@@ -1,0 +1,48 @@
+# GEN-NARRATION — HSK3 Day-03 — 34 items, ONE per line, in EXACT order
+# Voice: Evan Zhao (male) — model: eleven_v4 — single-voice TTS (paste into ElevenLabs Text-to-Speech)
+# Paste ONLY the 34 lines below (lines starting with # are instructions, do NOT paste).
+# Do NOT reorder, reword, or merge lines: the split step uses Whisper alignment against this same
+# list in this same order, so every line must come back as its own clip, in this order.
+# Order: 7 single characters, 3 words, 5 review answers, 5 example sentences,
+#         4 grammar examples, 5 reading chunks, 5 scramble targets.
+# --- 01-07: single characters (char) ---
+离
+南
+方
+农
+村
+热
+闹
+# --- 08-10: words (word) ---
+南方
+农村
+热闹
+# --- 11-15: review answers (rev) ---
+东边
+方便
+环境
+交通
+老家
+# --- 16-20: example sentences (sent) ---
+我家离学校很近。
+往南走，就是学校。
+南方比北方热。
+农村的空气很好。
+这里很热闹。
+# --- 21-24: grammar examples (gram) ---
+学校离我家很远。
+学校离我家很近。
+老家离学校很远。
+农村离城市很远。
+# --- 25-29: reading chunks (read) ---
+我的老家在南方的农村。
+城市很热闹，农村不热闹。
+但是农村的环境很好，我很喜欢农村。
+我很喜欢我的学校。
+学校离我家很近，我每天去学校。
+# --- 30-34: scramble targets (scr) ---
+我家离学校很近，学校在南边，南方很热闹。
+我的老家在南方的农村，那儿很热闹，我很喜欢农村。
+南方的农村很热闹，学校离我家很近，我每天去学校。
+南方的农村离城市很远，我家离学校很近。
+学校离我家很近老家离我家很远。

@@ -219,8 +219,6 @@ img, svg { max-width: 100%; }
 .dlg-zh ruby rt{font-size:.52em;color:#2563eb}
 .dlg-zh.hide-ruby rt{display:none}
 .dlg-vi{color:#64748b;font-size:14px;margin:2px 0 0 30px}
-.dlg-voice-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:6px 0}
-.dlg-voice-row select{flex:1;min-width:120px;max-width:100%;padding:4px 6px;border:1px solid #d1d5db;border-radius:6px;font-size:14px}
 /* --- Nút điều khiển Bài 8 gọn: chỉ icon, không chữ; tốc độ cùng hàng (theo ý anh 06/11) --- */
 .dlg-controls-row input[type=range]{flex:1;min-width:60px;vertical-align:middle}
 .dlg-controls-row input[type=number]{width:64px;padding:4px 6px;border:1px solid #d1d5db;border-radius:6px;font-size:14px}
@@ -229,9 +227,6 @@ img, svg { max-width: 100%; }
 .dlg-pinyin-btn{font-weight:700;border-radius:6px;padding:4px 10px;cursor:pointer}
 .dlg-pinyin-btn.on{background:#2563eb;color:#fff;border:1px solid #2563eb}
 .dlg-pinyin-btn.off{background:#e5e7eb;color:#6b7280;border:1px solid #d1d5db}
-
-.tts-voice-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:6px 0}
-.tts-voice-row select{flex:1;min-width:120px;max-width:100%;padding:4px 6px;border:1px solid #d1d5db;border-radius:6px;font-size:14px}
 </style>
 </head>
 <body>
@@ -241,6 +236,7 @@ img, svg { max-width: 100%; }
     <div class="progress-track"><div class="progress-fill" id="prog-fill"></div></div>
     <b id="prog-text">0 / 33</b>
     <button class="btn-sm active" id="ime-toggle-btn" onclick="toggleIME()" title="Bật/tắt chế độ gõ Pinyin trực tiếp">⌨️ Gõ Pinyin: BẬT</button>
+    <button class="btn-sm" id="mute-toggle-btn" onclick="toggleDay03Mute()" title="Tắt/bật âm thanh">🔊 Âm thanh: BẬT</button>
     <button class="btn-sm" onclick="resetAll()" title="Xoá tiến độ làm lại">↺</button>
   </div>
 
@@ -637,7 +633,6 @@ img, svg { max-width: 100%; }
 <h2>📚 Bài 7: Đọc hiểu đoạn văn – Chọn đáp án <span class="badge">Đọc hiểu HSK 3</span></h2>
 <div class="sub" style="margin-bottom:8px;">Đọc đoạn văn dưới đây (dùng các từ mới hôm nay) rồi chọn đáp án đúng cho 3 câu hỏi bên dưới:</div>
 <div class="reading-box">
-<div class="tts-voice-row"><span class="hint"><b>Giọng đọc:</b></span> <select class="tts-voice-select" id="tts-voice-read" aria-label="Chọn giọng đọc tiếng Trung"></select> <button class="tts-btn" type="button" onclick="previewCommonVoice()">🔊 Nghe thử</button></div><div class="hint" id="tts-voice-note-read">Đang kiểm tra giọng đọc trên thiết bị…</div>
 <div class="reading-zh hide-ruby">
 <section class="read-para">
 <div class="read-para-head"><button class="tts-btn" onclick="playChunked('read', 0.88, 0, 4)">🔊 Nghe đoạn này</button></div>
@@ -697,8 +692,6 @@ img, svg { max-width: 100%; }
 <button class="btn-sm dlg-icon-btn" id="dlg-toggle" onclick="toggleDlgScript()" title="Hiện/Ẩn lời thoại">👁️</button>
 <button class="btn-sm dlg-pinyin-btn off" id="dlg-pinyin-btn" onclick="toggleDlgRuby()" title="Hiện/Ẩn Pinyin">Pinyin</button>
 </div>
-<div id="dlg-voice-pickers" style="margin-top:8px;"><span class="hint">Đang kiểm tra giọng đọc trên thiết bị…</span></div>
-<div class="hint" id="dlg-voice-note" style="margin-top:4px;"></div>
 <div style="margin:8px 0;"><span class="hint">Nghe từng câu:</span> <button class="tts-btn" onclick="playDlgLine(0)">1</button> <button class="tts-btn" onclick="playDlgLine(1)">2</button> <button class="tts-btn" onclick="playDlgLine(2)">3</button> <button class="tts-btn" onclick="playDlgLine(3)">4</button> <button class="tts-btn" onclick="playDlgLine(4)">5</button> <button class="tts-btn" onclick="playDlgLine(5)">6</button> <button class="tts-btn" onclick="playDlgLine(6)">7</button> <button class="tts-btn" onclick="playDlgLine(7)">8</button></div>
 <div class="dlg-script" id="dlg-script" style="display:none">
 <div class="dlg-line"><span class="dlg-sp" style="background:#2563eb">小明</span> <span class="dlg-zh hide-ruby"><ruby>你<rt>Nǐ</rt></ruby><ruby>好<rt>hǎo</rt></ruby>！<ruby>你<rt>Nǐ</rt></ruby><ruby>今<rt>jīn</rt></ruby><ruby>天<rt>tiān</rt></ruby><ruby>去<rt>qù</rt></ruby><ruby>哪<rt>nǎ</rt></ruby><ruby>儿<rt>ér</rt></ruby>？<ruby>你<rt>Nǐ</rt></ruby><ruby>去<rt>qù</rt></ruby><ruby>农<rt>nóng</rt></ruby><ruby>村<rt>cūn</rt></ruby><ruby>还<rt>hái</rt></ruby><ruby>是<rt>shi</rt></ruby><ruby>去<rt>qù</rt></ruby><ruby>城<rt>chéng</rt></ruby><ruby>市<rt>shì</rt></ruby>？</span><div class="dlg-vi">Chào bạn! Hôm nay bạn đi đâu? Bạn đi nông thôn hay đi thành phố?</div></div>
@@ -710,7 +703,7 @@ img, svg { max-width: 100%; }
 <div class="dlg-line"><span class="dlg-sp" style="background:#2563eb">小明</span> <span class="dlg-zh hide-ruby"><ruby>我<rt>Wǒ</rt></ruby><ruby>也<rt>yě</rt></ruby><ruby>想<rt>xiǎng</rt></ruby><ruby>去<rt>qù</rt></ruby><ruby>农<rt>nóng</rt></ruby><ruby>村<rt>cūn</rt></ruby><ruby>看<rt>kàn</rt></ruby><ruby>看<rt>kàn</rt></ruby><ruby>风<rt>fēng</rt></ruby><ruby>景<rt>jǐng</rt></ruby>，<ruby>然<rt>rán</rt></ruby><ruby>后<rt>hòu</rt></ruby><ruby>去<rt>qù</rt></ruby><ruby>公<rt>gōng</rt></ruby><ruby>园<rt>yuán</rt></ruby><ruby>玩<rt>wán</rt></ruby><ruby>儿<rt>ér</rt></ruby>。</span><div class="dlg-vi">Tôi cũng muốn đi nông thôn ngắm phong cảnh, rồi đi công viên chơi.</div></div>
 <div class="dlg-line"><span class="dlg-sp" style="background:#db2777">小红</span> <span class="dlg-zh hide-ruby"><ruby>好<rt>Hǎo</rt></ruby>！<ruby>一<rt>Yì</rt></ruby><ruby>起<rt>qǐ</rt></ruby><ruby>去<rt>qù</rt></ruby><ruby>农<rt>nóng</rt></ruby><ruby>村<rt>cūn</rt></ruby><ruby>吧<rt>ba</rt></ruby>！<ruby>我<rt>Wǒ</rt></ruby><ruby>们<rt>men</rt></ruby><ruby>坐<rt>zuò</rt></ruby><ruby>汽<rt>qì</rt></ruby><ruby>车<rt>chē</rt></ruby><ruby>去<rt>qù</rt></ruby><ruby>农<rt>nóng</rt></ruby><ruby>村<rt>cūn</rt></ruby>，<ruby>很<rt>hěn</rt></ruby><ruby>快<rt>kuài</rt></ruby><ruby>就<rt>jiù</rt></ruby><ruby>到<rt>dào</rt></ruby><ruby>了<rt>le</rt></ruby>。</span><div class="dlg-vi">Được! Cùng đi nông thôn nhé! Chúng ta đi ô tô đến nông thôn, rất nhanh là tới.</div></div>
 </div>
-<div class="hint" id="dlg-tip">💡 Mẹo: nghe 2–3 lần trước khi hiện lời thoại. Chọn giọng cho từng người ở trên — giọng nam cho người nam, giọng nữ cho người nữ, bấm 🔊 Nghe thử để nghe giọng trước khi chọn.</div>
+<div class="hint" id="dlg-tip">💡 Mẹo: nghe 2–3 lần trước khi hiện lời thoại.</div>
 </div>
 <div class="q-item" id="dlg-1">
 <div><b>Câu 1.</b> 农村在哪儿？</div>
@@ -959,14 +952,130 @@ function markDone(id) { state.done[id] = true; delete state.wrong[id]; save(); u
 function recordWrong(id) { if (!state.done[id]) state.wrong[id] = true; save(); renderSummary(); }
 function resetAll() { if (!confirm('Xoá toàn bộ tiến độ đã lưu và làm lại từ đầu?')) return; try { localStorage.removeItem(LS_KEY); } catch (e) {} location.reload(); }
 
-// ====== TTS ======
+// ====== AUDIO: file mp3 ElevenLabs (audio/day03/) thay cho giọng trình duyệt ======
+// Map chữ Hán -> file mp3. Mọi chỗ gọi speak()/speakRate() đều đi qua đây.
+// Giọng kể chung: Evan Zhao (nam). Hội thoại: 小明 Evan Zhao, 小红 Yu-Ting.
+var DAY03_AUDIO = {
+  "离": "audio/day03/char-01-li.mp3",
+  "南": "audio/day03/char-02-nan.mp3",
+  "方": "audio/day03/char-03-fang.mp3",
+  "农": "audio/day03/char-04-nong.mp3",
+  "村": "audio/day03/char-05-cun.mp3",
+  "热": "audio/day03/char-06-re.mp3",
+  "闹": "audio/day03/char-07-nao.mp3",
+  "南方": "audio/day03/word-01-nanfang.mp3",
+  "农村": "audio/day03/word-02-nongcun.mp3",
+  "热闹": "audio/day03/word-03-renao.mp3",
+  "东边": "audio/day03/rev-01-dongbian.mp3",
+  "方便": "audio/day03/rev-02-fangbian.mp3",
+  "环境": "audio/day03/rev-03-huanjing.mp3",
+  "交通": "audio/day03/rev-04-jiaotong.mp3",
+  "老家": "audio/day03/rev-05-laojia.mp3",
+  "我家离学校很近。": "audio/day03/sent-01-wojia-li-xuexiao-hen-jin.mp3",
+  "往南走，就是学校。": "audio/day03/sent-02-wang-nan-zou.mp3",
+  "南方比北方热。": "audio/day03/sent-03-nanfang-bi-beifang-re.mp3",
+  "农村的空气很好。": "audio/day03/sent-04-nongcun-de-kongqi-hen-hao.mp3",
+  "这里很热闹。": "audio/day03/sent-05-zheli-hen-renao.mp3",
+  "学校离我家很远。": "audio/day03/gram-01-xuexiao-li-wojia-hen-yuan.mp3",
+  "学校离我家很近。": "audio/day03/gram-02-xuexiao-li-wojia-hen-jin.mp3",
+  "老家离学校很远。": "audio/day03/gram-03-laojia-li-xuexiao-hen-yuan.mp3",
+  "农村离城市很远。": "audio/day03/gram-04-nongcun-li-chengshi-hen-yuan.mp3",
+  "我的老家在南方的农村。": "audio/day03/read-01-wo-de-laojia.mp3",
+  "城市很热闹，农村不热闹。": "audio/day03/read-02-chengshi-renao.mp3",
+  "但是农村的环境很好，我很喜欢农村。": "audio/day03/read-03-danshi-nongcun.mp3",
+  "我很喜欢我的学校。": "audio/day03/read-04-wo-hen-xihuan-wo-de-xuexiao.mp3",
+  "学校离我家很近，我每天去学校。": "audio/day03/read-05-xuexiao-li-wojia-hen-jin.mp3",
+  "我家离学校很近，学校在南边，南方很热闹。": "audio/day03/scr-01-wojia-li-xuexiao.mp3",
+  "我的老家在南方的农村，那儿很热闹，我很喜欢农村。": "audio/day03/scr-02-wo-de-laojia.mp3",
+  "南方的农村很热闹，学校离我家很近，我每天去学校。": "audio/day03/scr-03-nanfang-de-nongcun.mp3",
+  "南方的农村离城市很远，我家离学校很近。": "audio/day03/scr-04-nanfang-de-nongcun-li-chengshi.mp3",
+  "学校离我家很近老家离我家很远。": "audio/day03/scr-05-xuexiao-li-wojia-laojia.mp3",
+  "你好！你今天去哪儿？你去农村还是去城市？": "audio/day03/dlg-01-ming.mp3",
+  "你好！我今天去农村看朋友，农村在南方，那里很漂亮啊。": "audio/day03/dlg-02-hong.mp3",
+  "农村在什么地方？农村离我们学校远吗？": "audio/day03/dlg-03-ming.mp3",
+  "农村在南方，离学校很远，可是那里很漂亮，我很喜欢农村啊。": "audio/day03/dlg-04-hong.mp3",
+  "城市热闹还是农村热闹？农村有什么地方很漂亮？": "audio/day03/dlg-05-ming.mp3",
+  "城市很热闹，农村不热闹，但是农村的风景很好，我很喜欢农村。": "audio/day03/dlg-06-hong.mp3",
+  "我也想去农村看看风景，然后去公园玩儿。": "audio/day03/dlg-07-ming.mp3",
+  "好！一起去农村吧！我们坐汽车去农村，很快就到了。": "audio/day03/dlg-08-hong.mp3"
+};
+var DAY03_DLG_FILES = [
+  "audio/day03/dlg-01-ming.mp3", "audio/day03/dlg-02-hong.mp3",
+  "audio/day03/dlg-03-ming.mp3", "audio/day03/dlg-04-hong.mp3",
+  "audio/day03/dlg-05-ming.mp3", "audio/day03/dlg-06-hong.mp3",
+  "audio/day03/dlg-07-ming.mp3", "audio/day03/dlg-08-hong.mp3"
+];
+var DAY03_MUTE_LS = 'hsk3-day03-muted';
+var day03Muted = false;
+try { day03Muted = localStorage.getItem(DAY03_MUTE_LS) === '1'; } catch (e) {}
+var day03Audio = new Audio();
+var day03SeqGen = 0;
+function day03FileFor(text) { return DAY03_AUDIO[text] || null; }
+function day03UpdateMuteBtn() {
+  var b = document.getElementById('mute-toggle-btn');
+  if (b) b.textContent = day03Muted ? '🔇 Âm thanh: TẮT' : '🔊 Âm thanh: BẬT';
+}
+function day03StopAudio() {
+  day03SeqGen++;
+  try { day03Audio.pause(); } catch (e) {}
+}
+function toggleDay03Mute() {
+  day03Muted = !day03Muted;
+  try { localStorage.setItem(DAY03_MUTE_LS, day03Muted ? '1' : '0'); } catch (e) {}
+  day03UpdateMuteBtn();
+  if (day03Muted) {
+    if (typeof stopChunked === 'function') { try { stopChunked(); } catch (e) {} }
+    if (typeof stopDlg === 'function') { try { stopDlg(); } catch (e) {} }
+    day03StopAudio();
+  }
+}
+// Phát 1 file; onEnd/onErr luôn được gọi (kể cả khi tắt tiếng/không có file)
+// để chuỗi đọc không bị kẹt.
+// Lưu ý: gán src sẽ reset playbackRate về 1 trên Chrome, nên phải gán tốc độ
+// SAU khi gán src (và gán lại sau play() cho chắc).
+function day03PlayOne(file, rate, onEnd, onErr) {
+  if (day03Muted || !file) { if (onEnd) onEnd(); return; }
+  try { day03Audio.pause(); } catch (e) {}
+  day03Audio.src = file;
+  day03Audio.playbackRate = rate || 0.88;
+  day03Audio.onended = function () { if (onEnd) onEnd(); };
+  day03Audio.onerror = function () { if (onErr) onErr(); };
+  var pr = day03Audio.play();
+  day03Audio.playbackRate = rate || 0.88;
+  if (pr && pr.catch) pr.catch(function () { if (onErr) onErr(); });
+}
+// Phát nhiều file nối tiếp (dùng cho đoạn văn ghép từ nhiều câu).
+function day03PlayFiles(files, rate) {
+  var gen = ++day03SeqGen;
+  var i = 0;
+  (function next() {
+    if (gen !== day03SeqGen || i >= files.length) return;
+    var f = files[i];
+    day03PlayOne(f, rate, function () { i++; next(); }, function () { i++; next(); });
+  })();
+}
 function speakRate(text, rate) {
-  if (!('speechSynthesis' in window)) return;
-  window.speechSynthesis.cancel();
-  var u = new SpeechSynthesisUtterance(text); u.lang = 'zh-CN'; u.rate = rate || 0.88;
-  window.speechSynthesis.speak(u);
+  if (typeof stopChunkedIfPlaying === 'function') { try { stopChunkedIfPlaying(); } catch (e) {} }
+  if (typeof stopDlgIfPlaying === 'function') { try { stopDlgIfPlaying(); } catch (e) {} }
+  day03StopAudio();
+  if (day03Muted) return;
+  rate = rate || 0.88;
+  var file = day03FileFor(text);
+  if (file) { day03PlayOne(file, rate); return; }
+  // Đoạn văn ghép (vd: nút "Nghe cả đoạn"): tách thành từng câu rồi phát nối tiếp.
+  var parts = [];
+  var re = /[^。]+。/g, m;
+  while ((m = re.exec(text)) !== null) parts.push(m[0]);
+  var files = [];
+  for (var k = 0; k < parts.length; k++) {
+    var f = day03FileFor(parts[k]);
+    if (f) files.push(f);
+  }
+  if (files.length) day03PlayFiles(files, rate);
+  else console.warn('[Day03 audio] no file for text:', text);
 }
 function speak(text) { speakRate(text, 0.88); }
+day03UpdateMuteBtn();
 
 // ====== BỘ GÕ PINYIN NHIỀU TRANG (Offline HSK Dictionary + Cloud 30 Candidates) ======
 var PAGE_SIZE = 6;
@@ -2958,110 +3067,11 @@ var dlgPaused = false;
 var dlgRate = 0.88;
 var dlgIdx = 0; // câu hội thoại đang đọc / đang tạm dừng ở đó
 var dlgGen = 0; // tăng mỗi lần dừng/bắt đầu chuỗi mới: chuỗi cũ hết hiệu lực
-var DLG_VOICE_LS = 'dialogue-voices';
-var DLG_ZH_VOICES = [];
-function dlgVoiceKey(v) { return v.voiceURI || v.name; }
-function dlgSavedVoices() {
-  try { return JSON.parse(localStorage.getItem(DLG_VOICE_LS) || '{}'); } catch (e) { return {}; }
-}
-function dlgSaveVoice(spId, key) {
-  var m = dlgSavedVoices(); m[spId] = key;
-  try { localStorage.setItem(DLG_VOICE_LS, JSON.stringify(m)); } catch (e) {}
-}
-function dlgDefaultKey(spIdx) {
-  if (!DLG_ZH_VOICES.length) return null;
-  return dlgVoiceKey(DLG_ZH_VOICES[Math.min(spIdx, DLG_ZH_VOICES.length - 1)]);
-}
-function dlgVoiceFor(spId) {
-  var saved = dlgSavedVoices()[spId];
-  for (var i = 0; i < DLG_ZH_VOICES.length; i++)
-    if (dlgVoiceKey(DLG_ZH_VOICES[i]) === saved) return DLG_ZH_VOICES[i];
-  var idx = 0;
-  for (var k = 0; k < DLG_SPEAKERS.length; k++) if (DLG_SPEAKERS[k].id === spId) idx = k;
-  var dk = dlgDefaultKey(idx);
-  for (var j = 0; j < DLG_ZH_VOICES.length; j++)
-    if (dlgVoiceKey(DLG_ZH_VOICES[j]) === dk) return DLG_ZH_VOICES[j];
-  return null;
-}
-function dlgPitchFor(spIdx) {
-  var keys = DLG_SPEAKERS.map(function (s) {
-    var v = dlgVoiceFor(s.id); return v ? dlgVoiceKey(v) : null;
-  });
-  var distinct = keys.filter(function (x, i, a) { return a.indexOf(x) === i; }).length;
-  if (distinct > 1) return 1.0;
-  return [0.9, 1.25, 1.0][spIdx % 3];
-}
 function dlgTip(text) {
   var tip = document.getElementById('dlg-tip');
   if (tip) tip.textContent = text;
 }
-var DLG_TIP_DEFAULT = "💡 Mẹo: nghe 2–3 lần trước khi hiện lời thoại. Chọn giọng cho từng người ở trên — giọng nam cho người nam, giọng nữ cho người nữ, bấm 🔊 Nghe thử để nghe giọng trước khi chọn.";
-function dlgVoiceNote() {
-  var note = document.getElementById('dlg-voice-note');
-  if (!note) return;
-  if (!DLG_ZH_VOICES.length) {
-    note.textContent = 'Thiết bị chưa tìm thấy giọng tiếng Trung — sẽ dùng giọng mặc định.';
-    return;
-  }
-  var txt = DLG_SPEAKERS.map(function (s) {
-    var v = dlgVoiceFor(s.id);
-    return s.name + ': ' + (v ? v.name : 'giọng mặc định');
-  }).join(' · ');
-  if (DLG_ZH_VOICES.length === 1) txt += '. Thiết bị chỉ có 1 giọng tiếng Trung nên các nhân vật dùng chung giọng, phân biệt bằng cao độ.';
-  note.textContent = txt;
-}
-function buildVoicePickers() {
-  var box = document.getElementById('dlg-voice-pickers');
-  if (!box) return;
-  box.innerHTML = '';
-  if (!('speechSynthesis' in window)) {
-    box.innerHTML = '<span class="hint">Trình duyệt này không hỗ trợ đọc giọng nói.</span>';
-    dlgTip('Trình duyệt này không hỗ trợ đọc giọng nói.');
-    return;
-  }
-  if (!DLG_ZH_VOICES.length) {
-    box.innerHTML = '<span class="hint">Thiết bị chưa tìm thấy giọng tiếng Trung — sẽ dùng giọng mặc định. (Trên điện thoại thường có sẵn giọng tiếng Trung.)</span>';
-    dlgTip('Trên thiết bị này không có giọng tiếng Trung nên chưa chọn được giọng — bài vẫn đọc bằng giọng mặc định.');
-    return;
-  }
-  dlgTip(DLG_TIP_DEFAULT);
-  DLG_SPEAKERS.forEach(function (s) {
-    var row = document.createElement('div');
-    row.className = 'dlg-voice-row';
-    var badge = document.createElement('span');
-    badge.className = 'dlg-sp'; badge.style.background = s.color; badge.textContent = s.name;
-    var lab = document.createElement('span');
-    lab.textContent = '(' + s.vi + ' · ' + (s.gender === 'nam' ? 'Nam' : 'Nữ') + ')';
-    var sel = document.createElement('select');
-    sel.id = 'dlg-voice-' + s.id;
-    DLG_ZH_VOICES.forEach(function (v) {
-      var o = document.createElement('option');
-      o.value = dlgVoiceKey(v); o.textContent = v.name;
-      sel.appendChild(o);
-    });
-    var cur = dlgVoiceFor(s.id);
-    if (cur) sel.value = dlgVoiceKey(cur);
-    sel.onchange = function () { setDlgVoice(s.id, sel.value); };
-    var prev = document.createElement('button');
-    prev.className = 'tts-btn'; prev.textContent = '🔊 Nghe thử';
-    prev.onclick = function () { previewDlgVoice(s.id); };
-    row.appendChild(badge); row.appendChild(lab); row.appendChild(sel); row.appendChild(prev);
-    box.appendChild(row);
-  });
-}
-function setDlgVoice(spId, key) { dlgSaveVoice(spId, key); dlgVoiceNote(); }
-function pickDlgVoices() {
-  if (!('speechSynthesis' in window)) return;
-  DLG_ZH_VOICES = window.speechSynthesis.getVoices().filter(function (v) {
-    return (v.lang || '').toLowerCase().indexOf('zh') === 0;
-  });
-  buildVoicePickers();
-  dlgVoiceNote();
-}
-if ('speechSynthesis' in window) {
-  pickDlgVoices();
-  window.speechSynthesis.onvoiceschanged = pickDlgVoices;
-}
+var DLG_TIP_DEFAULT = "💡 Mẹo: nghe 2–3 lần trước khi hiện lời thoại.";
 function setDlgRateNum(v) {
   v = parseFloat(v);
   if (isNaN(v)) v = 0.88;
@@ -3073,21 +3083,10 @@ function setDlgRateNum(v) {
   if (n) n.value = v;
 }
 function dlgSpeak(i, onDone) {
-  if (!('speechSynthesis' in window)) { if (onDone) onDone(); return; }
-  var line = DLG_LINES[i];
-  var spIdx = 0;
-  for (var k = 0; k < DLG_SPEAKERS.length; k++) if (DLG_SPEAKERS[k].id === line.sp) spIdx = k;
-  var u = new SpeechSynthesisUtterance(line.zh);
-  u.lang = 'zh-CN'; u.rate = dlgRate;
-  var v = dlgVoiceFor(line.sp);
-  if (v) u.voice = v;
-  u.pitch = dlgPitchFor(spIdx);
-  u.onend = function () { if (onDone) onDone(); };
-  u.onerror = function () { if (onDone) onDone(); };
-  window.speechSynthesis.speak(u);
+  day03PlayOne(DAY03_DLG_FILES[i], dlgRate, onDone, onDone);
 }
 function playDlgAllFrom(start) {
-  if (!('speechSynthesis' in window)) return;
+  if (day03Muted) return;
   stopDlg();
   if (typeof stopChunkedIfPlaying === 'function') { try { stopChunkedIfPlaying(); } catch (e) {} }
   dlgPlaying = true;
@@ -3113,7 +3112,7 @@ function updateDlgPlayBtn() {
   if (b) b.textContent = (dlgPlaying && !dlgPaused) ? '⏸️' : '▶️';
 }
 function toggleDlgPlay() {
-  if (!('speechSynthesis' in window)) return;
+  if (day03Muted) return;
   if (dlgPlaying && !dlgPaused) {
     // Tạm dừng: hủy utterance đang đọc, nhớ vị trí (đọc tiếp sẽ đọc lại
     // từ đầu câu đang dở). KHÔNG dùng pause()/resume(): trên Chrome/Android
@@ -3131,22 +3130,19 @@ function toggleDlgPlay() {
   }
 }
 function restartDlg() { playDlgAll(); updateDlgPlayBtn(); }
-function stopDlg() { dlgGen++; dlgPlaying = false; dlgPaused = false; if ('speechSynthesis' in window) { window.speechSynthesis.cancel(); window.speechSynthesis.resume(); } updateDlgPlayBtn(); }
+function stopDlg() { dlgGen++; day03SeqGen++; dlgPlaying = false; dlgPaused = false; try { day03Audio.pause(); } catch (e) {} updateDlgPlayBtn(); }
 // Chi dung khi player khac bat dau: chi dung hoi thoai khi no DANG DOC that,
 // khong xoa vi tri da tam dung (an pause roi bam player khac, bam lai ▶️
 // van doc tiep tu cau dang do thay vi doc lai tu dau).
 function stopDlgIfPlaying() { if (dlgPlaying && !dlgPaused) stopDlg(); }
 function playDlgLine(i) {
+  if (day03Muted) return;
   var wasActive = dlgPlaying || dlgPaused;
   stopDlg();
   // Dang nghe do thi bam nghe tung cau: giu vi tri tiep tuc o cau vua bam
   // (bam ▶️ se doc tiep tu cau do). Chua nghe gi thi khong doi vi tri.
   if (wasActive) { dlgIdx = i; dlgPaused = true; updateDlgPlayBtn(); }
   dlgSpeak(i);
-}
-function previewDlgVoice(spId) {
-  for (var i = 0; i < DLG_LINES.length; i++)
-    if (DLG_LINES[i].sp === spId) { playDlgLine(i); return; }
 }
 function toggleDlgScript() {
   var el = document.getElementById('dlg-script');
@@ -3169,85 +3165,11 @@ function toggleDlgRuby() {
 </script>
 
 <script>
-// ====== Giọng đọc chung + Nghe theo đoạn (chunked TTS) ======
-// Ghi đè speak()/speakRate() của file mẫu: mọi lần đọc lẻ đều dùng giọng
-// chung đã chọn (localStorage 'tts-voice'). Bài 8 không dùng 2 hàm này
-// (nó dùng dlgSpeak + giọng riêng theo nhân vật) nên không bị ảnh hưởng.
-var TTS_VOICE_LS = 'tts-voice';
-var TTS_ZH_VOICES = [];
+// ====== Nghe theo đoạn (chunked): mỗi chunk = 1 file mp3 (audio/day03/) ======
 // Các chunk do từng thẻ nghe khai báo trước đó:
 //   window.CHUNK_DATA['story'] = [<cảnh 1>, ...]; window.CHUNK_DATA['read'] = [<nhóm câu 1>, ...]
 var CHUNK_DATA = window.CHUNK_DATA || {};
 window.CHUNK_DATA = CHUNK_DATA;
-
-function ttsVoiceKey(v) { return v.voiceURI || v.name; }
-function ttsSavedVoiceKey() {
-  try { return localStorage.getItem(TTS_VOICE_LS) || ''; } catch (e) { return ''; }
-}
-function ttsVoiceFor() {
-  var saved = ttsSavedVoiceKey();
-  for (var i = 0; i < TTS_ZH_VOICES.length; i++)
-    if (ttsVoiceKey(TTS_ZH_VOICES[i]) === saved) return TTS_ZH_VOICES[i];
-  return TTS_ZH_VOICES.length ? TTS_ZH_VOICES[0] : null;
-}
-function ttsVoiceNote() {
-  var cur = ttsVoiceFor();
-  var txt;
-  if (!TTS_ZH_VOICES.length) txt = 'Thiết bị chưa tìm thấy giọng tiếng Trung — sẽ dùng giọng mặc định.';
-  else if (TTS_ZH_VOICES.length === 1) txt = 'Giọng đang dùng: ' + cur.name + '. Thiết bị chỉ có 1 giọng tiếng Trung.';
-  else txt = 'Giọng đang dùng: ' + cur.name + ' (' + TTS_ZH_VOICES.length + ' giọng tiếng Trung trên thiết bị).';
-  var notes = document.querySelectorAll('[id^="tts-voice-note-"]');
-  for (var k = 0; k < notes.length; k++) notes[k].textContent = txt;
-}
-function buildCommonVoicePickers() {
-  var sels = document.querySelectorAll('.tts-voice-select');
-  if (!sels.length) { ttsVoiceNote(); return; }
-  for (var s = 0; s < sels.length; s++) {
-    var sel = sels[s];
-    sel.innerHTML = '';
-    if (!('speechSynthesis' in window) || !TTS_ZH_VOICES.length) {
-      var o = document.createElement('option');
-      o.value = ''; o.textContent = 'Giọng mặc định';
-      sel.appendChild(o); sel.disabled = true;
-    } else {
-      sel.disabled = false;
-      TTS_ZH_VOICES.forEach(function (v) {
-        var op = document.createElement('option');
-        op.value = ttsVoiceKey(v); op.textContent = v.name;
-        sel.appendChild(op);
-      });
-      var cur = ttsVoiceFor();
-      if (cur) sel.value = ttsVoiceKey(cur);
-    }
-    sel.onchange = function () { setCommonVoice(this.value); };
-  }
-  ttsVoiceNote();
-}
-function setCommonVoice(key) {
-  try { localStorage.setItem(TTS_VOICE_LS, key); } catch (e) {}
-  var sels = document.querySelectorAll('.tts-voice-select');
-  for (var i = 0; i < sels.length; i++) sels[i].value = key;
-  ttsVoiceNote();
-}
-function pickCommonVoices() {
-  if (!('speechSynthesis' in window)) return;
-  TTS_ZH_VOICES = window.speechSynthesis.getVoices().filter(function (v) {
-    return (v.lang || '').toLowerCase().indexOf('zh') === 0;
-  });
-  buildCommonVoicePickers();
-}
-if ('speechSynthesis' in window) {
-  pickCommonVoices();
-  // Nối tiếp handler onvoiceschanged đã có (của Bài 8) thay vì ghi đè nó.
-  var _prevOnVoicesChanged = window.speechSynthesis.onvoiceschanged;
-  window.speechSynthesis.onvoiceschanged = function () {
-    if (typeof _prevOnVoicesChanged === 'function') { try { _prevOnVoicesChanged(); } catch (e) {} }
-    pickCommonVoices();
-  };
-}
-function previewCommonVoice() {
-  speakRate('你好，很高兴认识你。', 0.88);
-}
 
 // ----- Nghe theo đoạn: mỗi chunk = 1 utterance, onend gọi chunk tiếp theo -----
 var chunkCur = null; // {id, chunks, idx, end, rate, playing, paused, gen}
@@ -3266,7 +3188,8 @@ function stopChunked(id) {
     chunkCur.playing = false; chunkCur.paused = false; chunkCur.gen++;
     stoppedId = chunkCur.id; chunkCur = null;
   }
-  if ('speechSynthesis' in window) { window.speechSynthesis.cancel(); window.speechSynthesis.resume(); }
+  day03SeqGen++;
+  try { day03Audio.pause(); } catch (e) {}
   if (stoppedId) updateChunkPauseBtn(stoppedId);
   else if (!id) {
     var btns = document.querySelectorAll('[id^="chunk-pause-"]');
@@ -3279,7 +3202,7 @@ function stopChunkedIfPlaying() {
   if (chunkCur && chunkCur.playing && !chunkCur.paused) stopChunked();
 }
 function playChunked(id, rate, start, end) {
-  if (!('speechSynthesis' in window)) return;
+  if (day03Muted) return;
   var chunks = chunkChunks(id);
   if (!chunks.length) return;
   stopChunked();
@@ -3296,25 +3219,22 @@ function speakChunk(p, gen) {
   if (p.idx > p.end) { chunkCur = null; p.playing = false; p.paused = false; updateChunkPauseBtn(p.id); return; }
   var text = p.chunks[p.idx];
   if (!text) { p.idx++; speakChunk(p, gen); return; }
-  var u = new SpeechSynthesisUtterance(text);
-  u.lang = 'zh-CN'; u.rate = p.rate;
-  var v = ttsVoiceFor(); if (v) u.voice = v;
-  u.onend = function () {
+  var file = day03FileFor(text);
+  if (!file) { console.warn('[Day03 audio] no file for chunk:', text); p.idx++; speakChunk(p, gen); return; }
+  day03PlayOne(file, p.rate, function () {
     if (!p.playing || gen !== p.gen) return;
     p.idx++;
     speakChunk(p, gen);
-  };
-  u.onerror = function () {
-    // cancel() (bấm nút khác / dừng / Bài 8 bắt đầu) cũng kích hoạt onerror:
+  }, function () {
+    // Tạm dừng/dừng (bấm nút khác / Bài 8 bắt đầu) cũng kích hoạt onerror:
     // dừng hẳn chuỗi, KHÔNG đọc chunk tiếp theo.
     if (gen !== p.gen) return;
     if (chunkCur === p) chunkCur = null;
     p.playing = false; p.paused = false; updateChunkPauseBtn(p.id);
-  };
-  window.speechSynthesis.speak(u);
+  });
 }
 function toggleChunkPause(id) {
-  if (!('speechSynthesis' in window)) return;
+  if (day03Muted) return;
   if (!chunkCur || chunkCur.id !== id) return;
   if (chunkCur.paused) {
     // Đọc tiếp: đọc lại từ đầu chunk đang dừng (KHÔNG dùng pause()/
@@ -3329,7 +3249,8 @@ function toggleChunkPause(id) {
     // của utterance bị hủy không động vào chuỗi nữa.
     chunkCur.paused = true;
     chunkCur.gen++;
-    window.speechSynthesis.cancel();
+    day03SeqGen++;
+    try { day03Audio.pause(); } catch (e) {}
     updateChunkPauseBtn(id);
   }
 }
@@ -3354,7 +3275,7 @@ function setChunkRateNum(id, v) {
 // Nút play/pause 1 nút duy nhất (file tổng kết, theo format Bài 8 mới):
 // chưa đọc thì đọc từ đầu, đang đọc/tạm dừng thì đổi trạng thái.
 function toggleChunkPlay(id) {
-  if (!('speechSynthesis' in window)) return;
+  if (day03Muted) return;
   if (chunkCur && chunkCur.id === id) { toggleChunkPause(id); return; }
   playChunked(id, chunkRate[id] || 0.88);
 }
@@ -3391,20 +3312,6 @@ function toggleChunkHelp(helpId, btnId) {
   if (btn) btn.classList.toggle('dlg-btn-on', shown);
 }
 
-// ----- Ghi đè speak()/speakRate() của file mẫu (giữ nguyên chữ ký) -----
-// Mọi lần đọc lẻ (từ mới, câu ví dụ, bài nghe, đáp án đúng...) đều dùng
-// giọng chung đã chọn; đồng thời dừng mọi chuỗi chunk đang đọc dở.
-function speakRate(text, rate) {
-  if (!('speechSynthesis' in window)) return;
-  stopChunkedIfPlaying();
-  if (typeof stopDlgIfPlaying === 'function') { try { stopDlgIfPlaying(); } catch (e) {} }
-  window.speechSynthesis.cancel();
-  var u = new SpeechSynthesisUtterance(text);
-  u.lang = 'zh-CN'; u.rate = rate || 0.88;
-  var v = ttsVoiceFor(); if (v) u.voice = v;
-  window.speechSynthesis.speak(u);
-}
-function speak(text) { speakRate(text, 0.88); }
 </script>
 
 </body>
