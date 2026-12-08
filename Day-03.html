@@ -639,7 +639,6 @@ img, svg { max-width: 100%; }
 <p class="read-para-text"><ruby>我<rt>Wǒ</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>老<rt>lǎo</rt></ruby><ruby>家<rt>jiā</rt></ruby><ruby>在<rt>zài</rt></ruby><ruby>南<rt>nán</rt></ruby><ruby>方<rt>fāng</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>农<rt>nóng</rt></ruby><ruby>村<rt>cūn</rt></ruby>。 <ruby>城<rt>Chéng</rt></ruby><ruby>市<rt>shì</rt></ruby><ruby>很<rt>hěn</rt></ruby><ruby>热<rt>rè</rt></ruby><ruby>闹<rt>nao</rt></ruby>，<ruby>农<rt>nóng</rt></ruby><ruby>村<rt>cūn</rt></ruby><ruby>不<rt>bú</rt></ruby><ruby>热<rt>rè</rt></ruby><ruby>闹<rt>nao</rt></ruby>。 <ruby>但<rt>Dàn</rt></ruby><ruby>是<rt>shì</rt></ruby><ruby>农<rt>nóng</rt></ruby><ruby>村<rt>cūn</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>环<rt>huán</rt></ruby><ruby>境<rt>jìng</rt></ruby><ruby>很<rt>hěn</rt></ruby><ruby>好<rt>hǎo</rt></ruby>，<ruby>我<rt>wǒ</rt></ruby><ruby>很<rt>hěn</rt></ruby><ruby>喜<rt>xǐ</rt></ruby><ruby>欢<rt>huan</rt></ruby><ruby>农<rt>nóng</rt></ruby><ruby>村<rt>cūn</rt></ruby>。 <ruby>我<rt>Wǒ</rt></ruby><ruby>很<rt>hěn</rt></ruby><ruby>喜<rt>xǐ</rt></ruby><ruby>欢<rt>huan</rt></ruby><ruby>我<rt>wǒ</rt></ruby><ruby>的<rt>de</rt></ruby><ruby>学<rt>xué</rt></ruby><ruby>校<rt>xiào</rt></ruby>。 <ruby>学<rt>Xué</rt></ruby><ruby>校<rt>xiào</rt></ruby><ruby>离<rt>lí</rt></ruby><ruby>我<rt>wǒ</rt></ruby><ruby>家<rt>jiā</rt></ruby><ruby>很<rt>hěn</rt></ruby><ruby>近<rt>jìn</rt></ruby>，<ruby>我<rt>wǒ</rt></ruby><ruby>每<rt>měi</rt></ruby><ruby>天<rt>tiān</rt></ruby><ruby>去<rt>qù</rt></ruby><ruby>学<rt>xué</rt></ruby><ruby>校<rt>xiào</rt></ruby>。</p>
 </section>
 </div>
-<script>window.CHUNK_DATA = window.CHUNK_DATA || {}; window.CHUNK_DATA['read'] = ["我的老家在南方的农村。", "城市很热闹，农村不热闹。", "但是农村的环境很好，我很喜欢农村。", "我很喜欢我的学校。", "学校离我家很近，我每天去学校。"];</script>
 <div class="reading-Controls">
 <button class="tts-btn dlg-play-btn" id="chunk-play-read" onclick="toggleChunkPlay('read')" title="Nghe / Tạm dừng">▶️</button>
 <button class="tts-btn" onclick="restartChunked('read')">↺ Nghe lại từ đầu</button>
@@ -980,11 +979,7 @@ var DAY03_AUDIO = {
   "学校离我家很近。": "audio/day03/gram-02-xuexiao-li-wojia-hen-jin.mp3",
   "老家离学校很远。": "audio/day03/gram-03-laojia-li-xuexiao-hen-yuan.mp3",
   "农村离城市很远。": "audio/day03/gram-04-nongcun-li-chengshi-hen-yuan.mp3",
-  "我的老家在南方的农村。": "audio/day03/read-01-wo-de-laojia.mp3",
-  "城市很热闹，农村不热闹。": "audio/day03/read-02-chengshi-renao.mp3",
-  "但是农村的环境很好，我很喜欢农村。": "audio/day03/read-03-danshi-nongcun.mp3",
-  "我很喜欢我的学校。": "audio/day03/read-04-wo-hen-xihuan-wo-de-xuexiao.mp3",
-  "学校离我家很近，我每天去学校。": "audio/day03/read-05-xuexiao-li-wojia-hen-jin.mp3",
+  "我的老家在南方的农村。城市很热闹，农村不热闹。但是农村的环境很好，我很喜欢农村。我很喜欢我的学校。学校离我家很近，我每天去学校。": "audio/day03/read-passage-wo-de-laojia.mp3",
   "我家离学校很近，学校在南边，南方很热闹。": "audio/day03/scr-01-wojia-li-xuexiao.mp3",
   "我的老家在南方的农村，那儿很热闹，我很喜欢农村。": "audio/day03/scr-02-wo-de-laojia.mp3",
   "南方的农村很热闹，学校离我家很近，我每天去学校。": "audio/day03/scr-03-nanfang-de-nongcun.mp3",
@@ -1005,6 +1000,8 @@ var DAY03_DLG_FILES = [
   "audio/day03/dlg-05-ming.mp3", "audio/day03/dlg-06-hong.mp3",
   "audio/day03/dlg-07-ming.mp3", "audio/day03/dlg-08-hong.mp3"
 ];
+// Bài 7: đoạn văn đọc liền 1 file (không cắt thành câu rời).
+var DAY03_READ_FILE = "audio/day03/read-passage-wo-de-laojia.mp3";
 var DAY03_MUTE_LS = 'hsk3-day03-muted';
 var day03Muted = false;
 try { day03Muted = localStorage.getItem(DAY03_MUTE_LS) === '1'; } catch (e) {}
@@ -1035,11 +1032,18 @@ function toggleDay03Mute() {
 // để chuỗi đọc không bị kẹt.
 // Lưu ý: gán src sẽ reset playbackRate về 1 trên Chrome, nên phải gán tốc độ
 // SAU khi gán src (và gán lại sau play() cho chắc).
-function day03PlayOne(file, rate, onEnd, onErr) {
+function day03PlayOne(file, rate, onEnd, onErr, startAt) {
   if (day03Muted || !file) { if (onEnd) onEnd(); return; }
   try { day03Audio.pause(); } catch (e) {}
   day03Audio.src = file;
   day03Audio.playbackRate = rate || 0.88;
+  // startAt: tua tới vị trí giây (dùng khi nghe tiếp giữa chừng).
+  // Chỉ gán currentTime khi metadata đã sẵn, nếu chưa thì đợi sự kiện.
+  if (startAt) {
+    var doSeek = function () { try { day03Audio.currentTime = startAt; } catch (e) {} };
+    if (day03Audio.readyState >= 1) doSeek();
+    else day03Audio.addEventListener('loadedmetadata', doSeek, { once: true });
+  }
   day03Audio.onended = function () { if (onEnd) onEnd(); };
   day03Audio.onerror = function () { if (onErr) onErr(); };
   var pr = day03Audio.play();
@@ -3169,7 +3173,9 @@ function toggleDlgRuby() {
 <script>
 // ====== Nghe theo đoạn (chunked): mỗi chunk = 1 file mp3 (audio/day03/) ======
 // Các chunk do từng thẻ nghe khai báo trước đó:
-//   window.CHUNK_DATA['story'] = [<cảnh 1>, ...]; window.CHUNK_DATA['read'] = [<nhóm câu 1>, ...]
+//   window.CHUNK_DATA['story'] = [<cảnh 1>, ...]
+// Lưu ý: 'read' (Bài 7) KHÔNG dùng chunk nữa — đoạn văn là 1 file liền
+// (DAY03_READ_FILE), phát qua playReadSingle() trong playChunked().
 var CHUNK_DATA = window.CHUNK_DATA || {};
 window.CHUNK_DATA = CHUNK_DATA;
 
@@ -3203,8 +3209,30 @@ function stopChunked(id) {
 function stopChunkedIfPlaying() {
   if (chunkCur && chunkCur.playing && !chunkCur.paused) stopChunked();
 }
+// Bài 7 ('read'): đoạn văn là 1 file liền, phát trực tiếp thay vì
+// nối 5 chunk (tránh ngắt quãng giữa câu).
+function playReadSingle(p, gen, startAt) {
+  if (!p.playing || gen !== p.gen) return;
+  day03PlayOne(p.file, p.rate, function () {
+    if (!p.playing || gen !== p.gen) return;
+    chunkCur = null; p.playing = false; p.paused = false; updateChunkPauseBtn(p.id);
+  }, function () {
+    if (gen !== p.gen) return;
+    if (chunkCur === p) chunkCur = null;
+    p.playing = false; p.paused = false; updateChunkPauseBtn(p.id);
+  }, startAt);
+}
 function playChunked(id, rate, start, end) {
   if (day03Muted) return;
+  if (id === 'read') {
+    stopChunked();
+    if (typeof stopDlgIfPlaying === 'function') { try { stopDlgIfPlaying(); } catch (e) {} }
+    rate = (typeof chunkRate !== 'undefined' && chunkRate[id]) || rate || 0.88;
+    chunkCur = { id: id, single: true, file: DAY03_READ_FILE, rate: rate, playing: true, paused: false, gen: 0, pos: 0 };
+    updateChunkPauseBtn(id);
+    playReadSingle(chunkCur, chunkCur.gen, 0);
+    return;
+  }
   var chunks = chunkChunks(id);
   if (!chunks.length) return;
   stopChunked();
@@ -3239,17 +3267,18 @@ function toggleChunkPause(id) {
   if (day03Muted) return;
   if (!chunkCur || chunkCur.id !== id) return;
   if (chunkCur.paused) {
-    // Đọc tiếp: đọc lại từ đầu chunk đang dừng (KHÔNG dùng pause()/
-    // resume(): trên Chrome/Android resume() sau pause() thường không đọc
-    // tiếp, chuỗi đọc chết hẳn).
     chunkCur.paused = false;
     updateChunkPauseBtn(id);
-    speakChunk(chunkCur, chunkCur.gen);
+    // File liền ('read'): nghe tiếp đúng vị trí đã dừng (giữ currentTime).
+    // Chunk rời: đọc lại từ đầu chunk đang dừng.
+    if (chunkCur.single) playReadSingle(chunkCur, chunkCur.gen, chunkCur.pos || 0);
+    else speakChunk(chunkCur, chunkCur.gen);
   } else {
-    // Tạm dừng: hủy utterance đang đọc, giữ nguyên idx (đọc tiếp sẽ đọc
-    // lại chunk này). Tăng gen TRƯỚC khi cancel để callback onerror/onend
-    // của utterance bị hủy không động vào chuỗi nữa.
+    // Tạm dừng: giữ vị trí (file liền) hoặc giữ nguyên idx (chunk rời).
+    // Tăng gen TRƯỚC khi pause để callback onend/onerror của lần phát
+    // bị hủy không động vào chuỗi nữa.
     chunkCur.paused = true;
+    if (chunkCur.single) { try { chunkCur.pos = day03Audio.currentTime || 0; } catch (e) { chunkCur.pos = 0; } }
     chunkCur.gen++;
     day03SeqGen++;
     try { day03Audio.pause(); } catch (e) {}

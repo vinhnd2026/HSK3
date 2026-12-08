@@ -19,6 +19,12 @@ Each `audio/dayNN/` folder holds:
   ready for ElevenLabs Dialogue mode (one speaker card per turn, in order).
 - `*.mp3` — the generated clips.
 
+## Generation (updated 2026-12-08)
+
+Every clip is generated INDIVIDUALLY on the ElevenLabs web UI (one generation per clip, single-voice TTS for narration, one generation per dialogue line with the line's own voice) — NOT cut from one long recording. Cutting a long recording left stray sounds in some clips, so the split approach is retired for this lesson.
+
+The reading passage (Bài 7) is ONE continuous file (`read-passage-*.mp3`, the whole paragraph read straight through), not 5 per-sentence chunks: the page plays it as a single file.
+
 ## Naming scheme
 
 `<kind>-<nn>-<pinyin-slug>.mp3`, where `<kind>` is one of the prefixes below:
