@@ -236,7 +236,7 @@ img, svg { max-width: 100%; }
     <div class="progress-track"><div class="progress-fill" id="prog-fill"></div></div>
     <b id="prog-text">0 / 33</b>
     <button class="btn-sm active" id="ime-toggle-btn" onclick="toggleIME()" title="Bật/tắt chế độ gõ Pinyin trực tiếp">⌨️ Gõ Pinyin: BẬT</button>
-    <button class="btn-sm" id="mute-toggle-btn" onclick="toggleDay03Mute()" title="Tắt/bật âm thanh">🔊 Âm thanh: BẬT</button>
+    <button class="btn-sm active" id="mute-toggle-btn" onclick="toggleDay03Mute()" title="Tắt/bật âm thanh" aria-label="Bật/tắt âm thanh">🔊</button>
     <button class="btn-sm" onclick="resetAll()" title="Xoá tiến độ làm lại">↺</button>
   </div>
 
@@ -1013,7 +1013,9 @@ var day03SeqGen = 0;
 function day03FileFor(text) { return DAY03_AUDIO[text] || null; }
 function day03UpdateMuteBtn() {
   var b = document.getElementById('mute-toggle-btn');
-  if (b) b.textContent = day03Muted ? '🔇 Âm thanh: TẮT' : '🔊 Âm thanh: BẬT';
+  if (!b) return;
+  b.textContent = day03Muted ? '🔇' : '🔊';
+  if (day03Muted) b.classList.remove('active'); else b.classList.add('active');
 }
 function day03StopAudio() {
   day03SeqGen++;
