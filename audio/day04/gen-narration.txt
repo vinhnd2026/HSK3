@@ -1,0 +1,63 @@
+# GEN-NARRATION — HSK3 Day-04 — 27 items, ONE per line, in EXACT order
+# Voice: Evan Zhao (male) — model: eleven_v4 — single-voice TTS (ElevenLabs Text-to-Speech)
+# METHOD (same as Day-01/Day-02): generate EACH line as its OWN file,
+# one line at a time — paste one line, generate, download, move to the next line.
+# Do NOT paste all lines in one generation and do NOT slice a long file afterwards:
+# the sliced version left stray sounds and clipped single syllables on Day-03.
+# File for each line (same order as the lines below) — see manifest.json for the full map:
+#   01-08 char: char-01-shan / char-02-shang / char-03-dian / char-04-sheng /
+#     char-05-huo / char-06-tian / char-07-ye / char-08-xi
+#     (NO line for char-09-bian: 边 is a COPY of audio/day01/char-02-bian.mp3 — do not regenerate.)
+#   09-12 word: word-01-shangdian / word-02-shenghuo / word-03-tianye / word-04-xibian
+#   13-17 sent: sent-01-zhe-zuo-shan-hen-gao / sent-02-shangdian-zai-xuexiao-dongbian /
+#     sent-03-wo-xihuan-zheli-de-shenghuo / sent-04-tianye-li-you-henduo-hua /
+#     sent-05-shangdian-zai-xuexiao-de-xibian
+#   18-22 gram: gram-01-ta-xuexi-zhe-hen-gaoxing / gram-02-ta-gongzuo-zhe-hen-mang /
+#     gram-03-ta-zai-xuexiao-xuexi-zhe / gram-04-ta-zai-shangdian-gongzuo-zhe /
+#     gram-05-ta-xuexi-zhe-hen-lei
+#   23-26 scr: scr-01-shangdian-zai-xuexiao-de-xibian / scr-02-wo-xihuan-zher-de-shenghuo /
+#     scr-03-meitian-wo-qu-shangdian-mai-dongxi / scr-04-ta-kan-zhe-tianye
+#   27 read-passage: read-passage-shangdian-zai-xuexiao-de-xibian (ONE file, whole paragraph read straight through)
+# NOTE: no rev lines — Day-04's Bài 1 review answers (离 南 南方 农村 热闹)
+# are Day-03's clips (audio/day03/char-01-li, char-02-nan, word-01-nanfang,
+# word-02-nongcun, word-03-renao); the page map points at the audio/day03/
+# files (see README). No new rev files.
+# NOTE: single characters share no toneless pinyin here (shan/shang/dian/
+# sheng/huo/tian/ye/xi/bian are all distinct), so no tone-number suffix is
+# needed — unlike Day-01's rev-01-tian1 / rev-03-tian2 and Day-02's
+# char-02-bian / char-04-bian4.
+# Order: 8 single characters (1 copied: 边), 4 words, 5 example sentences,
+#         5 grammar examples, 4 scramble targets, 1 reading passage.
+# --- 01-08: single characters (char) ---
+山
+商
+店
+生
+活
+田
+野
+西
+# --- 09-12: words (word) ---
+商店
+生活
+田野
+西边
+# --- 13-17: example sentences (sent) ---
+这座山很高。
+商店在学校东边。
+我喜欢这里的生活。
+田野里有很多花。
+商店在学校的西边。
+# --- 18-22: grammar examples (gram, 着) ---
+他学习着，很高兴。
+他工作着，很忙。
+他在学校学习着。
+他在商店工作着。
+他学习着，很累。
+# --- 23-26: scramble targets (scr, Bài 6) ---
+商店在学校的西边，山也在西边，田野也很大。
+我喜欢这儿的生活，山很大，田野也很大，我每天去田野。
+每天我去商店买东西，商店在西边，东西很好，我很喜欢。
+他看着田野，山在西边，我喜欢这儿的生活。
+# --- 27: reading passage (read-passage, ONE file) ---
+商店在学校的西边。这儿有山，也有田野，生活很好。每天我去商店买东西，商店的东西很好。山在城市的西边，田野也在西边。我很喜欢这儿的生活。
