@@ -1,0 +1,226 @@
+{
+  "clips": [
+    {
+      "file": "audio/day01/char-01-bei.mp3",
+      "kind": "char",
+      "speaker": "evan-zhao",
+      "text": "北"
+    },
+    {
+      "file": "audio/day01/char-02-bian.mp3",
+      "kind": "char",
+      "speaker": "evan-zhao",
+      "text": "边"
+    },
+    {
+      "file": "audio/day01/char-03-fang.mp3",
+      "kind": "char",
+      "speaker": "evan-zhao",
+      "text": "方"
+    },
+    {
+      "file": "audio/day01/char-04-cheng.mp3",
+      "kind": "char",
+      "speaker": "evan-zhao",
+      "text": "城"
+    },
+    {
+      "file": "audio/day01/char-05-shi.mp3",
+      "kind": "char",
+      "speaker": "evan-zhao",
+      "text": "市"
+    },
+    {
+      "file": "audio/day01/word-01-beibian.mp3",
+      "kind": "word",
+      "speaker": "evan-zhao",
+      "text": "北边"
+    },
+    {
+      "file": "audio/day01/word-02-beifang.mp3",
+      "kind": "word",
+      "speaker": "evan-zhao",
+      "text": "北方"
+    },
+    {
+      "file": "audio/day01/word-03-chengshi.mp3",
+      "kind": "word",
+      "speaker": "evan-zhao",
+      "text": "城市"
+    },
+    {
+      "file": "audio/day01/rev-01-tian1.mp3",
+      "kind": "rev",
+      "speaker": "evan-zhao",
+      "text": "添"
+    },
+    {
+      "file": "audio/day01/rev-02-tian-mafan.mp3",
+      "kind": "rev",
+      "speaker": "evan-zhao",
+      "text": "添麻烦"
+    },
+    {
+      "file": "audio/day01/rev-03-tian2.mp3",
+      "kind": "rev",
+      "speaker": "evan-zhao",
+      "text": "甜"
+    },
+    {
+      "file": "audio/day01/rev-04-xinku.mp3",
+      "kind": "rev",
+      "speaker": "evan-zhao",
+      "text": "辛苦"
+    },
+    {
+      "file": "audio/day01/rev-05-zuoke.mp3",
+      "kind": "rev",
+      "speaker": "evan-zhao",
+      "text": "做客"
+    },
+    {
+      "file": "audio/day01/sent-01-zhe-jiu-shi-bei.mp3",
+      "kind": "sent",
+      "speaker": "evan-zhao",
+      "text": "这就是北。"
+    },
+    {
+      "file": "audio/day01/sent-02-beibian-zai-bei.mp3",
+      "kind": "sent",
+      "speaker": "evan-zhao",
+      "text": "北边在北。"
+    },
+    {
+      "file": "audio/day01/sent-03-beifang-zai-beibian.mp3",
+      "kind": "sent",
+      "speaker": "evan-zhao",
+      "text": "北方在北边。"
+    },
+    {
+      "file": "audio/day01/sent-04-zhe-jiu-shi-bian.mp3",
+      "kind": "sent",
+      "speaker": "evan-zhao",
+      "text": "这就是边。"
+    },
+    {
+      "file": "audio/day01/sent-05-chengshi-zai-beifang.mp3",
+      "kind": "sent",
+      "speaker": "evan-zhao",
+      "text": "城市在北方。"
+    },
+    {
+      "file": "audio/day01/gram-01-wo-zuotian-qu-xuexiao-le.mp3",
+      "kind": "gram",
+      "speaker": "evan-zhao",
+      "text": "我昨天去学校了。"
+    },
+    {
+      "file": "audio/day01/gram-02-wo-jintian-qu-xuexiao-le.mp3",
+      "kind": "gram",
+      "speaker": "evan-zhao",
+      "text": "我今天去学校了。"
+    },
+    {
+      "file": "audio/day01/gram-03-ta-jintian-xuexi-le.mp3",
+      "kind": "gram",
+      "speaker": "evan-zhao",
+      "text": "他今天学习了。"
+    },
+    {
+      "file": "audio/day01/gram-04-wo-mei-qu-xuexiao.mp3",
+      "kind": "gram",
+      "speaker": "evan-zhao",
+      "text": "我没去学校。"
+    },
+    {
+      "file": "audio/day01/gram-05-ta-zuotian-gongzuo-le.mp3",
+      "kind": "gram",
+      "speaker": "evan-zhao",
+      "text": "他昨天工作了。"
+    },
+    {
+      "file": "audio/day01/scr-01-zuotian-qu-beibian.mp3",
+      "kind": "scr",
+      "speaker": "evan-zhao",
+      "text": "我昨天去了城市的北边，那儿有学校。"
+    },
+    {
+      "file": "audio/day01/scr-02-beifang-da-chengshi.mp3",
+      "kind": "scr",
+      "speaker": "evan-zhao",
+      "text": "北方的大城市很大，我很喜欢北方。"
+    },
+    {
+      "file": "audio/day01/scr-03-zhe-ge-chengshi.mp3",
+      "kind": "scr",
+      "speaker": "evan-zhao",
+      "text": "这个城市在北方，城市的北边有学校，我每天去学校。"
+    },
+    {
+      "file": "audio/day01/scr-04-zuotian-mai-dongxi.mp3",
+      "kind": "scr",
+      "speaker": "evan-zhao",
+      "text": "我昨天买了东西，今天去了城市的北边。"
+    },
+    {
+      "file": "audio/day01/read-passage-wo-de-jia.mp3",
+      "kind": "read-passage",
+      "speaker": "evan-zhao",
+      "text": "我的家在城市的北边。北方的大城市很好。城市的北边有学校。我每天去学校学习。我很喜欢这个城市。"
+    },
+    {
+      "file": "audio/day01/dlg-01-ming.mp3",
+      "kind": "dlg",
+      "speaker": "evan-zhao",
+      "text": "你好！今天是周末，你想去哪儿玩儿？"
+    },
+    {
+      "file": "audio/day01/dlg-02-hong.mp3",
+      "kind": "dlg",
+      "speaker": "yu-ting",
+      "text": "你好！我想去公园玩儿，因为公园在我们城市的北边。"
+    },
+    {
+      "file": "audio/day01/dlg-03-ming.mp3",
+      "kind": "dlg",
+      "speaker": "evan-zhao",
+      "text": "公园在什么地方？我的朋友在北方，他也想去公园。"
+    },
+    {
+      "file": "audio/day01/dlg-04-hong.mp3",
+      "kind": "dlg",
+      "speaker": "yu-ting",
+      "text": "公园在学校对面，我们走路去公园，很快就到了。"
+    },
+    {
+      "file": "audio/day01/dlg-05-ming.mp3",
+      "kind": "dlg",
+      "speaker": "evan-zhao",
+      "text": "你在公园做什么？你在公园听音乐，还是唱歌？"
+    },
+    {
+      "file": "audio/day01/dlg-06-hong.mp3",
+      "kind": "dlg",
+      "speaker": "yu-ting",
+      "text": "我在公园听音乐，公园里也有人唱歌，我很喜欢公园啊。"
+    },
+    {
+      "file": "audio/day01/dlg-07-ming.mp3",
+      "kind": "dlg",
+      "speaker": "evan-zhao",
+      "text": "好！我们一起去公园吧，我也喜欢听音乐。"
+    },
+    {
+      "file": "audio/day01/dlg-08-hong.mp3",
+      "kind": "dlg",
+      "speaker": "yu-ting",
+      "text": "好！我们一起去公园吧！城市北边的公园很漂亮啊。"
+    }
+  ],
+  "day": "day01",
+  "dialogueVoices": {
+    "hong": "yu-ting",
+    "ming": "evan-zhao"
+  },
+  "narrationVoice": "evan-zhao"
+}
