@@ -10,7 +10,9 @@ body { font-family: -apple-system, "Segoe UI", Roboto, sans-serif; margin: 0; ba
 .wrap { max-width: 740px; margin: 0 auto; padding: 12px 14px 50px; }
 h1 { font-size: 22px; margin: 10px 0 4px; }
 .sub { color: #6b7280; font-size: 14px; margin-bottom: 14px; }
-.progress-bar { position: sticky; top: 0; z-index: 30; background: rgba(244,241,234,0.96); backdrop-filter: blur(4px); padding: 8px 0; border-bottom: 1px solid #e2ddd2; display: flex; justify-content: space-between; align-items: center; font-size: 13px; gap: 6px; flex-wrap: wrap; }
+.progress-bar { position: sticky; top: 0; z-index: 30; background: rgba(244,241,234,0.96); backdrop-filter: blur(4px); padding: 8px 0; border-bottom: 1px solid #e2ddd2; display: flex; justify-content: space-between; align-items: center; font-size: 13px; gap: 6px; flex-wrap: nowrap; white-space: nowrap; }
+.progress-bar span, .progress-bar b, .progress-bar button { flex-shrink: 0; }
+#mute-toggle-btn.muted { filter: grayscale(1); opacity: .45; }
 .progress-track { flex: 1; min-width: 80px; height: 8px; background: #e2ddd2; border-radius: 4px; margin: 0 6px; overflow: hidden; }
 .progress-fill { height: 100%; background: #16a34a; width: 0%; transition: width 0.3s ease; }
 .card { background: #fff; border-radius: 14px; padding: 18px 20px; margin: 16px 0; box-shadow: 0 1px 4px rgba(0,0,0,.08); }
@@ -156,8 +158,12 @@ img, svg { max-width: 100%; }
   .cloze-select { max-width: 40vw; }
   .reading-zh { font-size: 16.5px; }
   .sentence-zh { font-size: 17px; }
-  .progress-bar { font-size: 12px; }
+  .progress-bar { font-size: 12px; gap: 4px; }
+  .progress-track { min-width: 36px; }
   .mc-btn { font-size: 14px; }
+}
+@media (max-width: 380px) {
+  .progress-bar .prog-label { display: none; }
 }
 
 /* ====== Pinyin ruby trên đầu chữ Hán (phần đoạn văn) ====== */
@@ -232,10 +238,10 @@ img, svg { max-width: 100%; }
 <body>
 <div class="wrap">
   <div class="progress-bar">
-    <span>🎯 Tiến độ:</span>
+    <span class="prog-label">🎯 Tiến độ:</span>
     <div class="progress-track"><div class="progress-fill" id="prog-fill"></div></div>
     <b id="prog-text">0 / 33</b>
-    <button class="btn-sm active" id="ime-toggle-btn" onclick="toggleIME()" title="Bật/tắt chế độ gõ Pinyin trực tiếp">⌨️ Gõ Pinyin: BẬT</button>
+    <button class="btn-sm active" id="ime-toggle-btn" onclick="toggleIME()" title="Bật/tắt chế độ gõ Pinyin trực tiếp">⌨️ Pinyin</button>
     <button class="btn-sm active" id="mute-toggle-btn" onclick="toggleDay03Mute()" title="Tắt/bật âm thanh" aria-label="Bật/tắt âm thanh">🔊</button>
     <button class="btn-sm" onclick="resetAll()" title="Xoá tiến độ làm lại">↺</button>
   </div>
@@ -1011,8 +1017,9 @@ function day03FileFor(text) { return DAY03_AUDIO[text] || null; }
 function day03UpdateMuteBtn() {
   var b = document.getElementById('mute-toggle-btn');
   if (!b) return;
-  b.textContent = day03Muted ? '🔇' : '🔊';
+  b.textContent = '🔊';
   if (day03Muted) b.classList.remove('active'); else b.classList.add('active');
+  b.classList.toggle('muted', day03Muted);
 }
 function day03StopAudio() {
   day03SeqGen++;
@@ -2544,7 +2551,7 @@ function toggleIME() {
 function syncIMEUI() {
   var btn = document.getElementById('ime-toggle-btn');
   if (btn) {
-    btn.textContent = state.imeOn ? '⌨️ Gõ Pinyin: BẬT' : '⌨️ Gõ Pinyin: TẮT';
+    btn.textContent = '⌨️ Pinyin';
     btn.classList.toggle('active', state.imeOn);
   }
   document.querySelectorAll('.py-badge').forEach(function (b) {
