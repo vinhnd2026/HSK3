@@ -1,0 +1,56 @@
+# GEN-NARRATION — HSK3 Day-01 — 28 items, ONE per line, in EXACT order
+# Voice: Evan Zhao (male) — model: eleven_v4 — single-voice TTS (ElevenLabs Text-to-Speech)
+# METHOD (differs from Day-03's first attempt): generate EACH line as its OWN file,
+# one line at a time — paste one line, generate, download, move to the next line.
+# Do NOT paste all lines in one generation and do NOT slice a long file afterwards:
+# the sliced version left stray sounds and clipped single syllables on Day-03.
+# File for each line (same order as the lines below) — see manifest.json for the full map:
+#   01-05 char: char-01-bei / char-02-bian / char-03-fang / char-04-cheng / char-05-shi
+#   06-08 word: word-01-beibian / word-02-beifang / word-03-chengshi
+#   09-13 rev: rev-01-tian1 / rev-02-tian-mafan / rev-03-tian2 / rev-04-xinku / rev-05-zuoke
+#   14-18 sent: sent-01-zhe-jiu-shi-bei / sent-02-beibian-zai-bei / sent-03-beifang-zai-beibian /
+#     sent-04-zhe-jiu-shi-bian / sent-05-chengshi-zai-beifang
+#   19-23 gram: gram-01-wo-zuotian-qu-xuexiao-le / gram-02-wo-jintian-qu-xuexiao-le /
+#     gram-03-ta-jintian-xuexi-le / gram-04-wo-mei-qu-xuexiao / gram-05-ta-zuotian-gongzuo-le
+#   24-27 scr: scr-01-zuotian-qu-beibian / scr-02-beifang-da-chengshi / scr-03-zhe-ge-chengshi /
+#     scr-04-zuotian-mai-dongxi
+#   28 read-passage: read-passage-wo-de-jia (ONE file, whole paragraph read straight through)
+# NOTE: 添 (tiān, tone 1) and 甜 (tián, tone 2) share toneless pinyin 'tian', so their
+# files are rev-01-tian1.mp3 and rev-03-tian2.mp3 to keep filenames unique.
+# Order: 5 single characters, 3 words, 5 review answers, 5 example sentences,
+#         5 grammar examples, 4 scramble targets, 1 reading passage.
+# --- 01-05: single characters (char) ---
+北
+边
+方
+城
+市
+# --- 06-08: words (word) ---
+北边
+北方
+城市
+# --- 09-13: review answers (rev) ---
+添
+添麻烦
+甜
+辛苦
+做客
+# --- 14-18: example sentences (sent) ---
+这就是北。
+北边在北。
+北方在北边。
+这就是边。
+城市在北方。
+# --- 19-23: grammar examples (gram) ---
+我昨天去学校了。
+我今天去学校了。
+他今天学习了。
+我没去学校。
+他昨天工作了。
+# --- 24-27: scramble targets (scr) ---
+我昨天去了城市的北边，那儿有学校。
+北方的大城市很大，我很喜欢北方。
+这个城市在北方，城市的北边有学校，我每天去学校。
+我昨天买了东西，今天去了城市的北边。
+# --- 28: reading passage (read-passage, ONE file) ---
+我的家在城市的北边。北方的大城市很好。城市的北边有学校。我每天去学校学习。我很喜欢这个城市。

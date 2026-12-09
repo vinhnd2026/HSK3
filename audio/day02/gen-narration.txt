@@ -1,0 +1,58 @@
+# GEN-NARRATION — HSK3 Day-02 — 24 items, ONE per line, in EXACT order
+# Voice: Evan Zhao (male) — model: eleven_v4 — single-voice TTS (ElevenLabs Text-to-Speech)
+# METHOD (same as Day-01): generate EACH line as its OWN file,
+# one line at a time — paste one line, generate, download, move to the next line.
+# Do NOT paste all lines in one generation and do NOT slice a long file afterwards:
+# the sliced version left stray sounds and clipped single syllables on Day-03.
+# File for each line (same order as the lines below) — see manifest.json for the full map:
+#   01-09 char: char-01-dong / char-03-fang / char-04-bian4 / char-05-huan /
+#     char-06-jing / char-07-jiao / char-08-tong / char-09-lao / char-10-jia
+#     (NO line for char-02-bian: 边 is a COPY of audio/day01/char-02-bian.mp3 — do not regenerate.)
+#   10-14 sent: sent-01-xuexiao-zai-gongyuan-de-dongbian / sent-02-zheli-mai-dongxi-hen-fangbian /
+#     sent-03-zheli-de-huanjing-hen-hao / sent-04-zheli-de-jiaotong-hen-fangbian /
+#     sent-05-wo-de-laojia-zai-nongcun
+#   15-18 gram: gram-01-ta-xianzai-hen-mang-le / gram-02-wo-xianzai-hen-lei-le /
+#     gram-03-ta-xianzai-hen-gaoxing-le / gram-04-jintian-tai-hao-le
+#   19-23 scr: scr-01-wo-de-laojia-zai-dongbian / scr-02-zher-de-jiaotong-hen-fangbian /
+#     scr-03-wo-de-laojia-zai-chengshi-de-dongbian / scr-04-zher-de-jiaotong-tai-fangbian-le /
+#     scr-05-wo-jintian-hen-mang-xianzai-hen-lei-le
+#     (scr-05 is Bài 4's grammar scramble, gram-scr-2 — NOT a Bài 6 item.)
+#   24 read-passage: read-passage-wo-de-laojia-dongbian (ONE file, whole paragraph read straight through)
+# NOTE: no word lines here — the 5 words (东边 方便 环境 交通 老家) are COPIES of
+# Day-03's rev clips (audio/day03/rev-01..05), see manifest.json "reuse" entries.
+# NOTE: no rev lines — Day-02's Bài 1 review is Day-01's words (北 北边 北方 边 城市),
+# already recorded; the page map points at the audio/day01/ files (see README).
+# NOTE: 边 (biān, tone 1) and 便 (biàn, tone 4) share toneless pinyin "bian", so their
+# files are char-02-bian.mp3 and char-04-bian4.mp3 to keep filenames unique
+# (same tone-number trick as Day-01's rev-01-tian1 / rev-03-tian2).
+# Order: 9 single characters (1 copied), 5 example sentences,
+#         4 grammar examples, 5 scramble targets, 1 reading passage.
+# --- 01-09: single characters (char) ---
+东
+方
+便
+环
+境
+交
+通
+老
+家
+# --- 10-14: example sentences (sent) ---
+学校在公园的东边。
+这里买东西很方便。
+这里的环境很好。
+这里的交通很方便。
+我的老家在农村。
+# --- 15-18: grammar examples (gram) ---
+他现在很忙了。
+我现在很累了。
+他现在很高兴了。
+今天太好了。
+# --- 19-23: scramble targets (scr) ---
+我的老家在东边，环境很好，交通也很方便。
+这儿的交通很方便，我每天去学校，学校的环境也很好。
+我的老家在城市的东边，那儿的环境很好，我很喜欢我的老家。
+这儿的交通太方便了，我很喜欢这儿的环境。
+我今天很忙现在很累了。
+# --- 24: reading passage (read-passage, ONE file) ---
+我的老家在城市的东边。这儿的环境很好，交通也很方便。我每天去学校学习。我爸爸妈妈在老家，他们很喜欢这儿。我很喜欢我的老家。

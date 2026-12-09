@@ -1,0 +1,42 @@
+{
+  "id": "day01-dialogue",
+  "note": "HSK3 Day-01 dialogue (Bài 8), 8 turns. Dialogue mode, Eleven v4, no voice tags. Speakers: ming = 小明 = Evan Zhao (male); hong = 小红 = Yu-Ting (female). One speaker card per turn, in order; type only that turn's text.",
+  "turns": [
+    {
+      "sp": "ming",
+      "zh": "你好！今天是周末，你想去哪儿玩儿？"
+    },
+    {
+      "sp": "hong",
+      "zh": "你好！我想去公园玩儿，因为公园在我们城市的北边。"
+    },
+    {
+      "sp": "ming",
+      "zh": "公园在什么地方？我的朋友在北方，他也想去公园。"
+    },
+    {
+      "sp": "hong",
+      "zh": "公园在学校对面，我们走路去公园，很快就到了。"
+    },
+    {
+      "sp": "ming",
+      "zh": "你在公园做什么？你在公园听音乐，还是唱歌？"
+    },
+    {
+      "sp": "hong",
+      "zh": "我在公园听音乐，公园里也有人唱歌，我很喜欢公园啊。"
+    },
+    {
+      "sp": "ming",
+      "zh": "好！我们一起去公园吧，我也喜欢听音乐。"
+    },
+    {
+      "sp": "hong",
+      "zh": "好！我们一起去公园吧！城市北边的公园很漂亮啊。"
+    }
+  ],
+  "voices": {
+    "hong": "yu-ting",
+    "ming": "evan-zhao"
+  }
+}
