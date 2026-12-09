@@ -1,0 +1,251 @@
+{
+  "clips": [
+    {
+      "file": "audio/day02/char-01-dong.mp3",
+      "kind": "char",
+      "speaker": "evan-zhao",
+      "text": "东"
+    },
+    {
+      "file": "audio/day02/char-02-bian.mp3",
+      "kind": "char",
+      "reuse": "audio/day01/char-02-bian.mp3",
+      "speaker": "evan-zhao",
+      "text": "边"
+    },
+    {
+      "file": "audio/day02/char-03-fang.mp3",
+      "kind": "char",
+      "speaker": "evan-zhao",
+      "text": "方",
+      "reuse": "audio/day01/char-03-fang.mp3"
+    },
+    {
+      "file": "audio/day02/char-04-bian4.mp3",
+      "kind": "char",
+      "speaker": "evan-zhao",
+      "text": "便"
+    },
+    {
+      "file": "audio/day02/char-05-huan.mp3",
+      "kind": "char",
+      "speaker": "evan-zhao",
+      "text": "环"
+    },
+    {
+      "file": "audio/day02/char-06-jing.mp3",
+      "kind": "char",
+      "speaker": "evan-zhao",
+      "text": "境"
+    },
+    {
+      "file": "audio/day02/char-07-jiao.mp3",
+      "kind": "char",
+      "speaker": "evan-zhao",
+      "text": "交"
+    },
+    {
+      "file": "audio/day02/char-08-tong.mp3",
+      "kind": "char",
+      "speaker": "evan-zhao",
+      "text": "通"
+    },
+    {
+      "file": "audio/day02/char-09-lao.mp3",
+      "kind": "char",
+      "speaker": "evan-zhao",
+      "text": "老"
+    },
+    {
+      "file": "audio/day02/char-10-jia.mp3",
+      "kind": "char",
+      "speaker": "evan-zhao",
+      "text": "家"
+    },
+    {
+      "file": "audio/day02/word-01-dongbian.mp3",
+      "kind": "word",
+      "reuse": "audio/day03/rev-01-dongbian.mp3",
+      "speaker": "evan-zhao",
+      "text": "东边"
+    },
+    {
+      "file": "audio/day02/word-02-fangbian.mp3",
+      "kind": "word",
+      "reuse": "audio/day03/rev-02-fangbian.mp3",
+      "speaker": "evan-zhao",
+      "text": "方便"
+    },
+    {
+      "file": "audio/day02/word-03-huanjing.mp3",
+      "kind": "word",
+      "reuse": "audio/day03/rev-03-huanjing.mp3",
+      "speaker": "evan-zhao",
+      "text": "环境"
+    },
+    {
+      "file": "audio/day02/word-04-jiaotong.mp3",
+      "kind": "word",
+      "reuse": "audio/day03/rev-04-jiaotong.mp3",
+      "speaker": "evan-zhao",
+      "text": "交通"
+    },
+    {
+      "file": "audio/day02/word-05-laojia.mp3",
+      "kind": "word",
+      "reuse": "audio/day03/rev-05-laojia.mp3",
+      "speaker": "evan-zhao",
+      "text": "老家"
+    },
+    {
+      "file": "audio/day02/sent-01-xuexiao-zai-gongyuan-de-dongbian.mp3",
+      "kind": "sent",
+      "speaker": "evan-zhao",
+      "text": "学校在公园的东边。"
+    },
+    {
+      "file": "audio/day02/sent-02-zheli-mai-dongxi-hen-fangbian.mp3",
+      "kind": "sent",
+      "speaker": "evan-zhao",
+      "text": "这里买东西很方便。"
+    },
+    {
+      "file": "audio/day02/sent-03-zheli-de-huanjing-hen-hao.mp3",
+      "kind": "sent",
+      "speaker": "evan-zhao",
+      "text": "这里的环境很好。"
+    },
+    {
+      "file": "audio/day02/sent-04-zheli-de-jiaotong-hen-fangbian.mp3",
+      "kind": "sent",
+      "speaker": "evan-zhao",
+      "text": "这里的交通很方便。"
+    },
+    {
+      "file": "audio/day02/sent-05-wo-de-laojia-zai-nongcun.mp3",
+      "kind": "sent",
+      "speaker": "evan-zhao",
+      "text": "我的老家在农村。"
+    },
+    {
+      "file": "audio/day02/gram-01-ta-xianzai-hen-mang-le.mp3",
+      "kind": "gram",
+      "speaker": "evan-zhao",
+      "text": "他现在很忙了。"
+    },
+    {
+      "file": "audio/day02/gram-02-wo-xianzai-hen-lei-le.mp3",
+      "kind": "gram",
+      "speaker": "evan-zhao",
+      "text": "我现在很累了。"
+    },
+    {
+      "file": "audio/day02/gram-03-ta-xianzai-hen-gaoxing-le.mp3",
+      "kind": "gram",
+      "speaker": "evan-zhao",
+      "text": "他现在很高兴了。"
+    },
+    {
+      "file": "audio/day02/gram-04-jintian-tai-hao-le.mp3",
+      "kind": "gram",
+      "speaker": "evan-zhao",
+      "text": "今天太好了。"
+    },
+    {
+      "file": "audio/day02/scr-01-wo-de-laojia-zai-dongbian.mp3",
+      "kind": "scr",
+      "speaker": "evan-zhao",
+      "text": "我的老家在东边，环境很好，交通也很方便。"
+    },
+    {
+      "file": "audio/day02/scr-02-zher-de-jiaotong-hen-fangbian.mp3",
+      "kind": "scr",
+      "speaker": "evan-zhao",
+      "text": "这儿的交通很方便，我每天去学校，学校的环境也很好。"
+    },
+    {
+      "file": "audio/day02/scr-03-wo-de-laojia-zai-chengshi-de-dongbian.mp3",
+      "kind": "scr",
+      "speaker": "evan-zhao",
+      "text": "我的老家在城市的东边，那儿的环境很好，我很喜欢我的老家。"
+    },
+    {
+      "file": "audio/day02/scr-04-zher-de-jiaotong-tai-fangbian-le.mp3",
+      "kind": "scr",
+      "speaker": "evan-zhao",
+      "text": "这儿的交通太方便了，我很喜欢这儿的环境。"
+    },
+    {
+      "file": "audio/day02/scr-05-wo-jintian-hen-mang-xianzai-hen-lei-le.mp3",
+      "kind": "scr",
+      "speaker": "evan-zhao",
+      "text": "我今天很忙现在很累了。"
+    },
+    {
+      "file": "audio/day02/read-passage-wo-de-laojia-dongbian.mp3",
+      "kind": "read-passage",
+      "speaker": "evan-zhao",
+      "text": "我的老家在城市的东边。这儿的环境很好，交通也很方便。我每天去学校学习。我爸爸妈妈在老家，他们很喜欢这儿。我很喜欢我的老家。"
+    },
+    {
+      "file": "audio/day02/dlg-01-ming.mp3",
+      "kind": "dlg",
+      "speaker": "evan-zhao",
+      "text": "你的老家在哪儿？"
+    },
+    {
+      "file": "audio/day02/dlg-02-hong.mp3",
+      "kind": "dlg",
+      "speaker": "yu-ting",
+      "text": "我的老家在东边，不远。"
+    },
+    {
+      "file": "audio/day02/dlg-03-ming.mp3",
+      "kind": "dlg",
+      "speaker": "evan-zhao",
+      "text": "那里的交通方便吗？我们怎么去？"
+    },
+    {
+      "file": "audio/day02/dlg-04-hong.mp3",
+      "kind": "dlg",
+      "speaker": "yu-ting",
+      "text": "很方便。我们坐地铁去，很快就到了。"
+    },
+    {
+      "file": "audio/day02/dlg-05-ming.mp3",
+      "kind": "dlg",
+      "speaker": "evan-zhao",
+      "text": "你老家的环境好吗？"
+    },
+    {
+      "file": "audio/day02/dlg-06-hong.mp3",
+      "kind": "dlg",
+      "speaker": "yu-ting",
+      "text": "很好！老家的环境很好，那里很漂亮，我很喜欢啊。"
+    },
+    {
+      "file": "audio/day02/dlg-07-ming.mp3",
+      "kind": "dlg",
+      "speaker": "evan-zhao",
+      "text": "这个周末你回家吗？我想跟你一起去看看。"
+    },
+    {
+      "file": "audio/day02/dlg-08-hong.mp3",
+      "kind": "dlg",
+      "speaker": "yu-ting",
+      "text": "好！我这个周末回家，我们一起坐地铁去哇。"
+    },
+    {
+      "file": "audio/day02/dlg-09-ming.mp3",
+      "kind": "dlg",
+      "speaker": "evan-zhao",
+      "text": "太好了！周末见。"
+    }
+  ],
+  "day": "day02",
+  "dialogueVoices": {
+    "hong": "yu-ting",
+    "ming": "evan-zhao"
+  },
+  "narrationVoice": "evan-zhao"
+}

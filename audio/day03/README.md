@@ -41,3 +41,11 @@ page instead of re-recording: copy the file (or point at
 `../day03/<file>`) and add the text→file entry to that day's map.
 Keep the same naming scheme (`<kind>-##-<slug>.mp3`) and the same manifest
 format so every day stays consistent.
+
+## Note (2026-12-09)
+
+- `char-03-fang.mp3` replaced: the original v4 take read fàng (tone 4,
+  F0 falling ~152→106 Hz) instead of fāng (tone 1). Replaced with an
+  Eleven v3 take of Evan Zhao, F0 flat ~150 Hz (tone 1, verified the
+  same way Day-01's bad take was caught). Same file now serves Day-01,
+  Day-02 and Day-03.

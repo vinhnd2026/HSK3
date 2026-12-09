@@ -4,22 +4,24 @@
 
 ## Status (2026-12-09)
 
-- 35 of 36 clips verified (Whisper base + small-model rechecks, pitch-contour
+- 36 of 36 clips verified (Whisper base + small-model rechecks, pitch-contour
   checks for the tone-sensitive single syllables) and installed; `Day-01.html`
   is rebuilt with the file-based player (see `DAY01_AUDIO` in the page).
-- **PENDING — `char-03-fang.mp3` NOT installed (wrong take): the generated
-  file says fàng (tone 4), not fāng (tone 1).** Evidence: Whisper base heard
-  棒 (bàng), small heard 放 (fàng) on both beams, and the F0 contour falls
-  158→98 Hz — the same falling shape as the tone-4 control 市 (shì),
-  unlike the flat-high tone-1 controls 边/添 (~132 Hz). Regenerate the single
-  character 方 on the web UI, verify it the same way, then install it as
-  `audio/day01/char-03-fang.mp3` (no page or manifest change needed — the
-  map already references it; until then the 方 button plays nothing).
+- `char-03-fang.mp3` — installed 2026-12-09 with an **Eleven v3** take:
+  seven v4 takes of isolated 方 all came out fàng (tone 4, F0 falling
+  ~155→98 Hz), including two with a trailing 。, and Day-03's own
+  `char-03-fang.mp3` was the same wrong tone. The v3 take is fāng
+  (tone 1): F0 flat ~150 Hz the whole syllable, matching the flat-high
+  tone-1 control 边 (~134 Hz). Same file also installed as Day-03's
+  `char-03-fang.mp3` (replacing its wrong take) and Day-02's
+  `char-03-fang.mp3`. Lesson: isolated 方 misreads as fàng on v4 —
+  use v3 (or verify F0) for it on later days.
 - Yu-Ting dialogue clips were raised **+7.0 dB with a soft limiter**
   (`volume=7.0dB,alimiter=limit=0.95:level=false`) to match Evan Zhao:
   before −22.3 dB mean vs −15.2 dB; after −15.4 dB mean, peaks −0.1…−0.4 dB.
 - Generation cost: 355 credits total (narration batch 1: 25, batch 2: 179,
-  dialogue: 151). Account "Alex" balance after Day-01: **6,854 credits**.
+  dialogue: 151), plus ~3 credits for the 方 retakes (v4 + v3 tests).
+  Account "Alex" balance after Day-01 + 方 fix: **6,828 credits**.
 
 ## Voices
 
