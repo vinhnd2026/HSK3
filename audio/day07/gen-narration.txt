@@ -1,0 +1,75 @@
+# GEN-NARRATION — HSK3 Day-07 — 28 items, ONE per line, in EXACT order
+# Voice: Evan Zhao (male) — model: eleven_v4 — single-voice TTS (ElevenLabs Text-to-Speech)
+# METHOD (same as Day-01/Day-02/Day-04/Day-05/Day-06): generate EACH line as its OWN file,
+# one line at a time — paste one line, generate, download, move to the next line.
+# Do NOT paste all lines in one generation and do NOT slice a long file afterwards:
+# the sliced version left stray sounds and clipped single syllables on Day-03.
+# (Exception, Day-05 lesson: extracting a word from an in-context v4 sentence
+# file works when there is a real silence gap at the cut points and F0 + spectrum
+# confirm the cut — see Day-05 README, 一定, and Day-06 README, 心. Only use it
+# if an isolated word keeps failing after v3 retakes + History Gen-2 takes.)
+# File for each line (same order as the lines below) — see manifest.json for the full map:
+#   01-07 char: char-01-gang / char-02-jie / char-03-shao / char-04-ka /
+#     char-05-neng / char-06-rong / char-07-yi
+#   08-09 word: word-01-jieshao / word-02-rongyi
+#     (NO word lines for 卡 and 能: they are single-character words and use
+#     the char clips char-04-ka / char-05-neng — same rule as Day-06's 得/发,
+#     Day-05's 新/站 and Day-04's 山.)
+#   10-14 sent: sent-01-wo-gang-dao-jia / sent-02-qing-jieshao-yixia-ni-ziji /
+#     sent-03-wo-you-yi-zhang-yinhang-ka / sent-04-ni-neng-lai-ma /
+#     sent-05-zhe-ge-wenti-hen-rongyi
+#   15-22 gram: gram-01-ta-hui-changge / gram-02-ta-neng-qu-xuexiao /
+#     gram-03-ta-keyi-qu-xuexiao / gram-04-ta-yinggai-qu-xuexiao /
+#     gram-05-ta-bu-hui-changge / gram-06-ta-bu-neng-qu-xuexiao /
+#     gram-07-mingtian-ni-dei-qu-xuexiao / gram-08-ta-neng-bu-neng-qu-xuexiao
+#   23-27 scr: scr-01-ta-hui-changge-ye-hui-tiaowu /
+#     scr-02-wo-gang-lai-zhe-er / scr-03-wo-you-ka /
+#     scr-04-pengyou-gang-lai-zhe-er / scr-05-ni-yinggai-zuo-ditie-qu-xuexiao
+#   28 read-passage: read-passage-jin-tian-wo-gang-lai-zhe-er (ONE file, whole passage read straight through)
+# NOTE: no rev lines — Day-07's Bài 1 review answers (充值 担心 得 发 服务)
+# are Day-06's clips (audio/day06/word-01-chongzhi, word-02-danxin,
+# char-05-de, char-06-fa, word-03-fuwu); the page map points at
+# the audio/day06/ files (see README). No new rev files.
+# NOTE: single characters share no toneless pinyin here (gang/jie/shao/ka/
+# neng/rong/yi are all distinct), so no tone-number suffix is needed —
+# unlike Day-01's rev-01-tian1 / rev-03-tian2 and Day-02's
+# char-02-bian / char-04-bian4. (易 yì shares toneless "yi" with nothing
+# in Day-07; 卡 kǎ shares nothing either.)
+# NOTE: 得 in gram-07 (明天你得去学校。) is děi (tone 3, "must"), same as
+# Day-06's char clip — the gram example is read děi, not neutral de.
+# Order: 7 single characters, 2 words, 5 example sentences,
+#         8 grammar examples, 5 scramble targets, 1 reading passage.
+# --- 01-07: single characters (char) ---
+刚
+介
+绍
+卡
+能
+容
+易
+# --- 08-09: words (word) ---
+介绍
+容易
+# --- 10-14: example sentences (sent) ---
+我刚到家。
+请介绍一下你自己。
+我有一张银行卡。
+你能来吗？
+这个问题很容易。
+# --- 15-22: grammar examples (gram, 会 / 能 / 可以 / 应该 / 得 + 动词) ---
+他会唱歌。
+他能去学校。
+他可以去学校。
+他应该去学校。
+他不会唱歌。
+他不能去学校。
+明天你得去学校。
+他能不能去学校？
+# --- 23-27: scramble targets (scr) ---
+他会唱歌也会跳舞。
+我刚来这儿，朋友给我介绍新地方，我很高兴，坐地铁很容易。
+我有卡，能坐地铁去商店买东西，坐地铁很容易，也很方便。
+朋友刚来这儿，他觉得这儿的环境很好，坐地铁很容易，交通也很方便。
+你应该坐地铁去学校，我能帮你，很容易。
+# --- 28: reading passage (read-passage, ONE file) ---
+今天我刚来这儿，朋友给我介绍新地方。这儿的环境很好，交通也很方便，东西很新鲜。我有卡，能坐地铁，坐地铁很容易。地铁站在城市的北边，坐地铁去商店很方便。我朋友刚来，他一定很喜欢这儿的生活。朋友给我介绍新地方，我很高兴，也很喜欢这儿。我有卡，坐地铁去商店买东西很容易，也很方便。朋友刚来这儿，他说这儿的环境很好，交通也很方便。
