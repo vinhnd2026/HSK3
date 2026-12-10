@@ -1,0 +1,104 @@
+# GEN-NARRATION — HSK3 Day-14 — 28 items, ONE per line, in EXACT order
+# Voice: Evan Zhao (male) — model: eleven_v4 — single-voice TTS (ElevenLabs Text-to-Speech)
+# METHOD (same as Day-01/Day-02/Day-04/Day-05/Day-06/Day-07/Day-08/Day-09/Day-10/Day-11/Day-12/Day-13): generate EACH line as its OWN file,
+# one line at a time — paste one line, generate, download, move to the next line.
+# Do NOT paste all lines in one generation and do NOT slice a long file afterwards:
+# the sliced version left stray sounds and clipped single syllables on Day-03.
+# (Exception, Day-05 lesson: extracting a word from an in-context v4 sentence
+# file works when there is a real silence gap at the cut points and F0 + spectrum
+# confirm the cut — see Day-05 README, 一定, Day-06 README, 心, Day-07
+# README, 能/容, Day-08 README, 网 (marginal pass after 17 attempts),
+# Day-09 README, 种 (cut from scr-03), Day-10 README, dlg-10's 早点儿
+# (standalone clip spliced into the v4 original after 5 full takes dropped
+# the 儿), and Day-12 README, 量/奶/温 (all 5 takes of each failed —
+# v4 + 2×v3 Gen-1 + Gen-2 — before extraction from the read passage /
+# word files worked). Only use it if an isolated word keeps failing after
+# v3 retakes + History Gen-2 takes. Reliable cut method: decode source to
+# wav with ffmpeg, slice in numpy, 15 ms fades in numpy, encode mp3 with
+# libmp3lame — ffmpeg -ss/-to AFTER -i silently produced all-zero files.)
+# File for each line (same order as the lines below) — see manifest.json for the full map:
+#   01-08 char (NO reuse — all 8 chars are new; checked against the
+#     day01–day13 manifests: no isolated clip of 休/息/药/医/院/制/白/天
+#     exists. Day-01's rev-01-tian1 / rev-03-tian2 are 添/甜, homophones
+#     of 天, not the same character):
+#     char-01-xiu / char-02-xi / char-03-yao / char-04-yi /
+#     char-05-yuan / char-06-zhi / char-07-bai / char-08-tian
+#   09-12 word: word-01-xiuxi / word-02-yiyuan / word-03-aazhi /
+#     word-04-baitian
+#     (NO word line for 药: it is a single-character word and uses the
+#     char clip char-03-yao — same rule as Day-13's 头/先, Day-12's 量/疼,
+#     Day-11's 高, Day-10's 第/度, Day-09's 种, Day-08's 下, Day-07's
+#     卡/能, Day-06's 得/发, Day-05's 新/站 and Day-04's 山.)
+#   13-17 sent: sent-01-lei-le-jiu-xiu-xi-yi-xia /
+#     sent-02-gan-mao-le-yao-chi-yao /
+#     sent-03-ta-sheng-bing-le-qu-yi-yuan-kan-bing /
+#     sent-04-wo-men-chi-fan-aazhi-mei-ge-ren-fu-zi-ji-de /
+#     sent-05-bai-tian-hen-re-wan-shang-hen-leng
+#     (sent-01 and sent-03 are also the two Bài 2 listening items.
+#     sent-04 contains AA制 — Latin letters; check at verification time
+#     how the model reads "AA". All 5 sentences end with 。 — no ? or !
+#     this day, so the Bài 5 splitter bug (Day-13 lesson) does not bite
+#     here, but the rebuild must still use the fixed regex
+#     /[^。？！]+[。？！]/g.)
+#   18-22 gram (5: 可能补语 V + 得/不 + 完/到/见/懂):
+#     gram-01-ta-qu-de-dao-xue-xiao /
+#     gram-02-ta-qu-bu-dao-xue-xiao /
+#     gram-03-ta-gong-zuo-de-wan /
+#     gram-04-ta-gong-zuo-bu-wan /
+#     gram-05-ta-qu-de-dao-yi-yuan
+#     (得 here is de, neutral; 不 is bú before 到 in gram-02 (tone
+#     sandhi) and bù before 完 in gram-04 — generate whole sentences
+#     as written, do not "correct" the tones.)
+#   23-27 scr (5: scr-01 = gram-scr-2 target in Bài 4, cf. Day-06/07/10/11
+#     convention; scr-02..05 = Bài 6 scr-1..4 — Day-14 HAS a gram-scr-2
+#     box, unlike Day-13):
+#     scr-01-ta-jin-tian-qu-bu-dao-xue-xiao-zai-jia-xiu-xi /
+#     scr-02-bai-tian-wo-zai-jia-xiu-xi-qu-yi-yuan-kan-bing-yi-sheng-shuo-wo-yao-chi-yao /
+#     scr-03-bai-tian-wo-zai-jia-xiu-xi-mei-you-wei-kou-bu-xiang-chi-dan-gao-wo-xiang-he-niu-nai /
+#     scr-04-bai-tian-wo-zai-jia-xiu-xi-hen-shu-fu-yi-sheng-shuo-wo-ying-gai-chi-yao /
+#     scr-05-wo-jin-tian-kan-bu-jian-yi-sheng-ye-chi-bu-xia-dong-xi-zhi-neng-zai-jia-xiu-xi
+#   28 read-passage: read-passage-wo-jin-tian-gan-mao-le-tou-teng-ye-fa-shao-le-wo-xiang-qu-yi-yuan-kan-bing (ONE file, whole passage read straight through)
+# NOTE: no rev lines — Day-14's Bài 1 review answers (头 头疼 胃口 洗手间 先)
+# are Day-13's clips (audio/day13/char-01-tou, word-01-touteng,
+# word-02-weikou, word-03-xishoujian, char-08-xian); the page map points at the
+# audio/day13/ files (see README). No new rev files.
+# NOTE: the 8 chars share no toneless pinyin (xiu/xi/yao/yi/yuan/zhi/bai/
+# tian are all distinct), so no tone-number suffix is needed — unlike
+# Day-01's rev-01-tian1 / rev-03-tian2 and Day-02's char-02-bian /
+# char-04-bian4.
+# Order: 8 single characters, 4 words, 5 example sentences, 5 grammar
+#         examples, 5 scramble targets, 1 reading passage.
+# --- 01-08: single characters (char) ---
+休
+息
+药
+医
+院
+制
+白
+天
+# --- 09-12: words (word) ---
+休息
+医院
+AA制
+白天
+# --- 13-17: example sentences (sent) ---
+累了就休息一下。
+感冒了要吃药。
+他生病了，去医院看病。
+我们吃饭AA制，每个人付自己的。
+白天很热，晚上很冷。
+# --- 18-22: grammar examples (gram: 可能补语 V + 得/不 + 完/到/见/懂) ---
+他去得到学校。
+他去不到学校。
+他工作得完。
+他工作不完。
+他去得到医院。
+# --- 23-27: scramble targets (scr: scr-01 = gram-scr-2 in Bài 4; scr-02..05 = Bài 6 scr-1..4) ---
+他今天去不到学校在家休息。
+白天我在家休息，去医院看病，医生说我要吃药。
+白天我在家休息，没有胃口，不想吃蛋糕，我想喝牛奶。
+白天我在家休息，很舒服，医生说我应该吃药。
+我今天看不见医生，也吃不下东西，只能在家休息。
+# --- 28: reading passage (read-passage, ONE file) ---
+我今天感冒了，头疼，也发烧了，我想去医院看病。妈妈给我量体温，体温很高，我很担心。医生说我可能要打针，我先去洗手间，再去看病。我不知道发烧多少度，只知道头很疼。我第一件事是去医院看病，再回家休息。我回家休息，喝了妈妈买的牛奶，觉得很舒服，头不疼了。我没有胃口，不想吃蛋糕，只想喝牛奶。医生说我应该吃药，早上吃一次，晚上吃一次，我拉肚子了，不能吃蛋糕。我的头不疼了，体温也不高了，我很高兴。我现在很舒服，明天可以去学校了。
