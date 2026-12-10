@@ -1,0 +1,105 @@
+# GEN-NARRATION — HSK3 Day-13 — 24 items, ONE per line, in EXACT order
+# Voice: Evan Zhao (male) — model: eleven_v4 — single-voice TTS (ElevenLabs Text-to-Speech)
+# METHOD (same as Day-01/Day-02/Day-04/Day-05/Day-06/Day-07/Day-08/Day-09/Day-10/Day-11/Day-12): generate EACH line as its OWN file,
+# one line at a time — paste one line, generate, download, move to the next line.
+# Do NOT paste all lines in one generation and do NOT slice a long file afterwards:
+# the sliced version left stray sounds and clipped single syllables on Day-03.
+# (Exception, Day-05 lesson: extracting a word from an in-context v4 sentence
+# file works when there is a real silence gap at the cut points and F0 + spectrum
+# confirm the cut — see Day-05 README, 一定, Day-06 README, 心, Day-07
+# README, 能/容, Day-08 README, 网 (marginal pass after 17 attempts),
+# Day-09 README, 种 (cut from scr-03), Day-10 README, dlg-10's 早点儿
+# (standalone clip spliced into the v4 original after 5 full takes dropped
+# the 儿), and Day-12 README, 量/奶/温 (all 5 takes of each failed —
+# v4 + 2×v3 Gen-1 + Gen-2 — before extraction from the read passage /
+# word files worked). Only use it if an isolated word keeps failing after
+# v3 retakes + History Gen-2 takes. Reliable cut method: decode source to
+# wav with ffmpeg, slice in numpy, 15 ms fades in numpy, encode mp3 with
+# libmp3lame — ffmpeg -ss/-to AFTER -i silently produced all-zero files.)
+# File for each line (same order as the lines below) — see manifest.json for the full map:
+#   01-08 char (NO char-02: 疼 reuses Day-12's verified char-06-teng.mp3 —
+#     Day-12's isolated 疼 téng, verified tone 2 (F0 dip 103→rise 151,
+#     +48 Hz), live since Day-12. NO char-06: 手 reuses Day-08's
+#     char-03-shou.mp3 — Day-08's isolated 手 shǒu, verified tone 3
+#     as a MARGINAL pass (dip ~103, rise to ~116/129 at 30–51% energy,
+#     comparable to Day-07's 卡 take 2), live since Day-08. The page map
+#     points speak('疼') at audio/day12/char-06-teng.mp3 and speak('手')
+#     at audio/day08/char-03-shou.mp3, same reuse rule as Day-12's 服
+#     reusing Day-06's char-07-fu, Day-11's 能 reusing Day-07's
+#     char-05-neng, Day-10's 发 reusing Day-06's char-06-fa and Day-09's
+#     一 reusing Day-05's char-05-yi):
+#     char-01-tou / char-03-wei / char-04-kou / char-05-xi /
+#     char-07-jian / char-08-xian
+#     (疼 is téng tone 2 in both 头疼 and Day-12's 我的头很疼; the char
+#     clip is the citation tone, the word clip 头疼 carries the connected
+#     pronunciation — same split as Day-12's 服: citation fú vs the word
+#     舒服. 手 is shǒu tone 3 in both 洗手间 and Day-08's 手写.)
+#   09-11 word: word-01-touteng / word-02-weikou / word-03-xishoujian
+#     (NO word line for 头 or 先: they are single-character words and use
+#     the char clips char-01-tou / char-08-xian — same rule as Day-12's
+#     量/疼, Day-11's 高, Day-10's 第/度, Day-09's 种, Day-08's 下,
+#     Day-07's 卡/能, Day-06's 得/发, Day-05's 新/站 and Day-04's 山.)
+#   12-16 sent: sent-01-wo-de-tou-bu-teng-le /
+#     sent-02-wo-tou-teng-xiang-xiu-xi-yi-xia /
+#     sent-03-ta-sheng-bing-le-mei-you-wei-kou /
+#     sent-04-qing-wen-xi-shou-jian-zai-na-er /
+#     sent-05-ni-xian-chi-wo-hou-chi
+#     (sent-01 and sent-03 are also the two Bài 2 listening items.
+#     sent-04 contains 哪儿 (erhua) — check the 儿 at verification time
+#     with the same F0/F3 checks as the read-passage 一点儿.)
+#   17-21 gram (5: 先……再/然后……):
+#     gram-01-ta-xian-qu-xue-xiao-zai-qu-shang-dian /
+#     gram-02-ta-xian-xue-xi-ran-hou-qu-xue-xiao /
+#     gram-03-ta-xian-da-zhen-ran-hou-qu-xue-xiao /
+#     gram-04-ta-xian-qu-shang-dian-zai-qu-xue-xiao /
+#     gram-05-ta-xian-xue-xi-ran-hou-qu-pao-bu
+#   22-25 scr (4: Bài 6 scr-1..4 — Bài 4 has NO scramble box this day,
+#     unlike Day-06/07/10/11, so there is no gram-scr-2 target):
+#     scr-01-wo-tou-teng-ying-gai-xian-qu-xi-shou-jian-zai-qu-kan-bing-yi-sheng-gei-wo-liang-ti-wen /
+#     scr-02-wo-mei-you-wei-kou-xiang-he-niu-nai-tou-bu-teng-le-wo-hen-gao-xing /
+#     scr-03-wo-mei-you-wei-kou-xian-qu-xi-shou-jian-zai-qu-kan-bing /
+#     scr-04-wo-xian-qu-xi-shou-jian-zai-qu-kan-bing-ran-hou-hui-jia-shui-jiao
+#   26 read-passage: read-passage-wo-jin-tian-gan-mao-le-tou-teng-ye-fa-shao-le (ONE file, whole passage read straight through)
+# NOTE: no rev lines — Day-13's Bài 1 review answers (量 牛奶 舒服 疼 体温)
+# are Day-12's clips (audio/day12/char-01-liang, word-01-niunai,
+# word-02-shufu, char-06-teng, word-03-tiwen); the page map points at the
+# audio/day12/ files (see README). No new rev files.
+# NOTE: the 8 chars share no toneless pinyin (tou/teng/wei/kou/xi/shou/
+# jian/xian are all distinct), so no tone-number suffix is needed —
+# unlike Day-01's rev-01-tian1 / rev-03-tian2 and Day-02's char-02-bian /
+# char-04-bian4. (疼 téng shares toneless "teng" with Day-12's
+# char-06-teng and 手 shǒu shares toneless "shou" with Day-08's
+# char-03-shou — those ARE the same files being reused, not collisions.)
+# Order: 6 single characters (疼 and 手 reused, not generated), 3 words,
+#         5 example sentences, 5 grammar examples, 4 scramble targets,
+#         1 reading passage.
+# --- 01-08: single characters (char; 疼 and 手 are reuse, not generated) ---
+头
+胃
+口
+洗
+间
+先
+# --- 09-11: words (word) ---
+头疼
+胃口
+洗手间
+# --- 12-16: example sentences (sent) ---
+我的头不疼了。
+我头疼，想休息一下。
+他生病了，没有胃口。
+请问，洗手间在哪儿？
+你先吃，我后吃。
+# --- 17-21: grammar examples (gram: 先……再/然后……) ---
+他先去学校，再去商店。
+他先学习，然后去学校。
+他先打针，然后去学校。
+他先去商店，再去学校。
+他先学习，然后去跑步。
+# --- 22-25: scramble targets (scr: Bài 6 scr-1..4) ---
+我头疼，应该先去洗手间，再去看病，医生给我量体温。
+我没有胃口，想喝牛奶，头不疼了，我很高兴。
+我没有胃口，先去洗手间，再去看病。
+我先去洗手间，再去看病，然后回家睡觉。
+# --- 26: reading passage (read-passage, ONE file) ---
+我今天感冒了，头疼，也发烧了。我应该先去洗手间，再去看病。医生给我量体温，说我可能要打针，我很担心。我喝了牛奶，觉得舒服一点儿，头不疼了。我发微信给朋友，说我今天不能去上课。我头疼，也发烧了，我应该先去看病，再回家睡觉。医生给我量体温，我的体温很高，医生说我感冒了，不能去上课。我发微信给朋友，朋友很担心我，明天他来我家。
