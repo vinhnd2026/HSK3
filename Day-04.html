@@ -832,7 +832,7 @@ img, svg { max-width: 100%; }
 </div>
 <div class="footer">Học tốt nhé anh! Làm xong anh chép phần Tổng kết gửi em nhé — câu nào sai em sẽ đưa vào danh sách “Cần ôn thêm”.</div>
 </div>
-<script src="https://cdn.jsdelivr.net/npm/hanzi-writer@3.5.0/dist/hanzi-writer.min.js"></script>
+<script src="assets/hanzi-writer.min.js"></script>
 <script>
 // ====== Trạng thái + lưu trữ (localStorage) ======
 var LS_KEY = 'hsk3-Day-04';
@@ -2848,7 +2848,8 @@ BOXES.forEach(function (b) {
   var w = HanziWriter.create(b.box, b.char, {
     width: 146, height: 146, padding: 8, showOutline: true, outlineColor: '#cbd5e1',
     strokeColor: '#171c26', highlightColor: '#dc2626', drawingColor: '#2563eb', drawingWidth: 20,
-    strokeAnimationSpeed: 1, delayBetweenStrokes: 240, showHintAfterMisses: 1
+    strokeAnimationSpeed: 1, delayBetweenStrokes: 240, showHintAfterMisses: 1,
+    charDataLoader: function (ch) { return fetch('assets/hanzi-data/' + encodeURIComponent(ch) + '.json').then(function (r) { return r.json(); }); }
   });
   writers[b.box] = w; runAnimLoop(b.box, b.char);
 });
