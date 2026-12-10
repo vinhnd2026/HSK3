@@ -1,0 +1,92 @@
+# GEN-NARRATION — HSK3 Day-09 — 26 items, ONE per line, in EXACT order
+# Voice: Evan Zhao (male) — model: eleven_v4 — single-voice TTS (ElevenLabs Text-to-Speech)
+# METHOD (same as Day-01/Day-02/Day-04/Day-05/Day-06/Day-07/Day-08): generate EACH line as its OWN file,
+# one line at a time — paste one line, generate, download, move to the next line.
+# Do NOT paste all lines in one generation and do NOT slice a long file afterwards:
+# the sliced version left stray sounds and clipped single syllables on Day-03.
+# (Exception, Day-05 lesson: extracting a word from an in-context v4 sentence
+# file works when there is a real silence gap at the cut points and F0 + spectrum
+# confirm the cut — see Day-05 README, 一定, Day-06 README, 心, Day-07
+# README, 能/容, and Day-08 README, 网 (marginal pass after 17 attempts).
+# Only use it if an isolated word keeps failing after v3 retakes + History
+# Gen-2 takes. Reliable cut method: decode source to wav with ffmpeg, slice
+# in numpy, 15 ms fades in numpy, encode mp3 with libmp3lame — ffmpeg
+# -ss/-to AFTER -i silently produced all-zero files.)
+# File for each line (same order as the lines below) — see manifest.json for the full map:
+#   01-08 char (NO char-03: 一 reuses Day-05's verified char-05-yi.mp3,
+#     flat ~131-138 Hz tone 1 — see README; the page map points speak('一')
+#     at audio/day05/char-05-yi.mp3, same reuse rule as Day-04's dialogue
+#     turn 1 copying Day-02's dlg-01-ming):
+#     char-01-xu / char-02-yao / char-04-jiu / char-05-ying /
+#     char-06-gai / char-07-zhong / char-08-zhu / char-09-ce
+#   09-11 word: word-01-xuyao / word-02-yinggai / word-03-zhuce
+#     (NO word line for 种: it is a single-character word and uses the char
+#     clip char-07-zhong — same rule as Day-08's 下, Day-07's 卡/能,
+#     Day-06's 得/发, Day-05's 新/站 and Day-04's 山.
+#     NO word line for 一……就……: it is a pattern, not a contiguous word,
+#     and the page has no speak button for it — do NOT invent a clip.)
+#   12-16 sent: sent-01-wo-xu-yao-yi-ge-xin-shou-ji /
+#     sent-02-ta-yi-hui-jia-jiu-shui-jiao-le /
+#     sent-03-ni-ying-gai-duo-xiu-xi /
+#     sent-04-zhe-zhong-cha-hen-hao-he /
+#     sent-05-qing-xian-zhu-ce-yi-ge-zhang-hao
+#   17-21 gram: gram-01-wo-yi-qu-xue-xiao-jiu-xue-xi /
+#     gram-02-ta-yi-lai-xue-xiao-jiu-gong-zuo /
+#     gram-03-wo-yi-lai-xue-xiao-jiu-shang-wang /
+#     gram-04-ta-yi-qu-shang-dian-jiu-mai-dong-xi /
+#     gram-05-wo-yi-shang-wang-jiu-xue-xi
+#   22-25 scr: scr-01-wo-xu-yao-yi-ge-xin-shou-ji /
+#     scr-02-zhe-zhong-shou-ji-hen-hao-ta-yi-hui-jia /
+#     scr-03-zhe-zhong-shou-ji-hen-hao-ni-ying-gai-mai /
+#     scr-04-wo-yi-hui-jia-jiu-shang-wang
+#     (scr-02 and scr-03 both start 这种手机很好 — filenames are
+#     disambiguated by their second clause, NOT by a -1/-2 suffix.)
+#   26 read-passage: read-passage-wo-jin-tian-dei-qu-shang-dian (ONE file, whole passage read straight through)
+# NOTE: no rev lines — Day-09's Bài 1 review answers (上网 手写 输入法 微信 下)
+# are Day-08's clips (audio/day08/word-01-shangwang, word-02-shouxie,
+# word-03-shurufa, word-04-weixin, char-10-xia); the page map points at
+# the audio/day08/ files (see README). No new rev files.
+# NOTE: the 9 chars share no toneless pinyin (xu/yao/yi/jiu/ying/gai/
+# zhong/zhu/ce are all distinct), so no tone-number suffix is needed —
+# unlike Day-01's rev-01-tian1 / rev-03-tian2 and Day-02's
+# char-02-bian / char-04-bian4. (一 yī shares toneless "yi" with Day-05's
+# char-05-yi — that IS the same file being reused, not a collision.)
+# NOTE: 一 appears with tone sandhi inside sentences (yí before 去/来/上,
+# yì before 回) — that is correct in-context pronunciation; only the
+# isolated char clip must be the citation tone yī (tone 1), which the
+# reused Day-05 file already is (flat ~131-138 Hz).
+# Order: 8 single characters (一 reused, not generated), 3 words,
+#         5 example sentences, 5 grammar examples, 4 scramble targets,
+#         1 reading passage.
+# --- 01-08: single characters (char; 一 is reuse, not generated) ---
+需
+要
+就
+应
+该
+种
+注
+册
+# --- 09-11: words (word) ---
+需要
+应该
+注册
+# --- 12-16: example sentences (sent) ---
+我需要一个新手机。
+他一回家就睡觉了。
+你应该多休息。
+这种茶很好喝。
+请先注册一个账号。
+# --- 17-21: grammar examples (gram, 一……就……) ---
+我一去学校就学习。
+他一来学校就工作。
+我一来学校就上网。
+他一去商店就买东西。
+我一上网就学习。
+# --- 22-25: scramble targets (scr, all Bài 6 — NO gram-scr-2 box in Bài 4) ---
+我需要一个新手机，也需要注册一个微信，你应该注册一个微信。
+这种手机很好，他一回家就用手机学习，你也应该买一个。
+这种手机很好，你应该买，我需要注册一个微信。
+我一回家就上网，朋友一来我就很高兴。
+# --- 26: reading passage (read-passage, ONE file) ---
+我今天得去商店，因为我的手机没有钱，我很担心。商店的服务很好，我去商店给手机充值，很容易。我刚来商店，朋友就发微信给我，说他在商店等我。我发微信给朋友，说我需要买一张新卡。朋友给我介绍商店的服务，也介绍一种输入法。这种输入法很容易，我应该用它上网。我一上网就发微信给朋友，朋友很高兴。我喜欢手写，也喜欢用输入法，两个都很容易。我下去买东西，朋友也下去，他应该注册微信，再上网。我能帮他注册，他不用担心，很容易。
