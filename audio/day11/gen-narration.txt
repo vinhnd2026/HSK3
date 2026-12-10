@@ -1,0 +1,114 @@
+# GEN-NARRATION — HSK3 Day-11 — 30 items, ONE per line, in EXACT order
+# Voice: Evan Zhao (male) — model: eleven_v4 — single-voice TTS (ElevenLabs Text-to-Speech)
+# METHOD (same as Day-01/Day-02/Day-04/Day-05/Day-06/Day-07/Day-08/Day-09/Day-10): generate EACH line as its OWN file,
+# one line at a time — paste one line, generate, download, move to the next line.
+# Do NOT paste all lines in one generation and do NOT slice a long file afterwards:
+# the sliced version left stray sounds and clipped single syllables on Day-03.
+# (Exception, Day-05 lesson: extracting a word from an in-context v4 sentence
+# file works when there is a real silence gap at the cut points and F0 + spectrum
+# confirm the cut — see Day-05 README, 一定, Day-06 README, 心, Day-07
+# README, 能/容, Day-08 README, 网 (marginal pass after 17 attempts),
+# Day-09 README, 种 (cut from scr-03), and Day-10 README, dlg-10's 早点儿
+# (standalone clip spliced into the v4 original after 5 full takes dropped
+# the 儿). Only use it if an isolated word keeps failing after v3 retakes +
+# History Gen-2 takes. Reliable cut method: decode source to wav with ffmpeg,
+# slice in numpy, 15 ms fades in numpy, encode mp3 with libmp3lame — ffmpeg
+# -ss/-to AFTER -i silently produced all-zero files.)
+# File for each line (same order as the lines below) — see manifest.json for the full map:
+#   01-10 char (NO char-07: 能 reuses Day-07's verified char-05-neng.mp3 —
+#     extracted from the Day-07 read passage, F0 rises 119.4→164.9 Hz, clean
+#     tone-2 rise; see README. The page map points speak('能')
+#     at audio/day07/char-05-neng.mp3, same reuse rule as Day-10's 发
+#     reusing Day-06's char-06-fa and Day-09's 一 reusing Day-05's
+#     char-05-yi):
+#     char-01-gan / char-02-mao / char-03-gao / char-04-kan /
+#     char-05-bing / char-06-ke / char-08-la / char-09-du / char-10-zi
+#     (子 is zǐ tone 3 as an isolated citation — inside 拉肚子/肚子 it is
+#     neutral zi; the char clip is the citation tone, the word clip carries
+#     the connected pronunciation.)
+#   11-14 word: word-01-ganmao / word-02-kanbing / word-03-keneng /
+#     word-04-laduzi
+#     (NO word line for 高: it is a single-character word and uses the char
+#     clip char-03-gao — same rule as Day-10's 第/度, Day-09's 种,
+#     Day-08's 下, Day-07's 卡/能, Day-06's 得/发, Day-05's 新/站
+#     and Day-04's 山.)
+#   15-18 sent (NO sent-02: 这座山很高。 reuses Day-04's
+#     sent-01-zhe-zuo-shan-hen-gao.mp3 — same reuse rule; the page map
+#     points at the audio/day04/ file):
+#     sent-01-tian-qi-leng-le-wo-gan-mao-le /
+#     sent-03-wo-tou-teng-qu-yi-yuan-kan-bing /
+#     sent-04-ming-tian-ke-neng-xia-yu /
+#     sent-05-ta-chi-huai-dong-xi-la-du-zi-le
+#   19-25 gram (7: 5 x 要……了 + 2 x 离合动词):
+#     gram-01-ta-ma-shang-yao-qu-kan-bing-le /
+#     gram-02-ta-kuai-yao-qu-xue-xiao-le /
+#     gram-03-ta-ming-tian-jiu-yao-qu-kan-bing-le /
+#     gram-04-wo-jin-tian-jiu-yao-qu-kan-bing-le /
+#     gram-05-ta-yao-qu-kan-bing-le /
+#     gram-06-ta-qu-yi-yuan-kan-le-bing-xian-zai-hen-shu-fu /
+#     gram-07-ta-kan-le-bing-jin-tian-mei-you-qu-xue-xiao
+#     (gram-06/07 are the 离合动词 examples: shown as gram-ex in the
+#     看病 word section AND repeated in the Bài 4 离合动词 box —
+#     same classification as Day-10's gram-06..09 and Day-06's
+#     gram-06/07 担 sentences.)
+#   26-30 scr (5: scr-01 = gram-scr-2 target in Bài 4, cf. Day-06/07/10
+#     convention; scr-02..05 = Bài 6 scr-1..4):
+#     scr-01-ta-ming-tian-jiu-yao-qu-xue-xiao-le /
+#     scr-02-wo-gan-mao-le-ke-neng-bu-neng-qu-xue-xiao-yi-sheng-shuo-wo-gan-mao-le /
+#     scr-03-ta-yao-qu-kan-bing-ming-tian-ke-neng-hen-mang-bu-neng-qu-xue-xiao /
+#     scr-04-ta-kan-le-bing-ke-neng-gan-mao-le-jin-tian-mei-you-qu-xue-xiao /
+#     scr-05-wo-ma-shang-yao-qu-kan-bing-yi-sheng-shuo-wo-ke-neng-gan-mao-le
+#     (scr-01 differs from gram-03 only in the verb: 去学校 vs 去看病 —
+#     generate both as written. scr-04's data-target in the HTML literally
+#     contains spaces after the commas: "他看了病， 可能感冒了，
+#     今天没有去学校。" — same as Day-10's scr-02. Generate the sentence
+#     as written; at Whisper verification, strip spaces before comparing.)
+#   31 read-passage: read-passage-wo-gan-mao-le-hai-la-du-zi-bu-neng-qu-xue-xiao (ONE file, whole passage read straight through)
+# NOTE: no rev lines — Day-11's Bài 1 review answers (打针 蛋糕 第 度 发烧)
+# are Day-10's clips (audio/day10/word-01-dazhen, word-02-dangao,
+# char-05-di, char-06-du, word-03-fashao); the page map points at the
+# audio/day10/ files (see README). No new rev files.
+# NOTE: the 10 chars share no toneless pinyin (gan/mao/gao/kan/bing/ke/
+# neng/la/du/zi are all distinct), so no tone-number suffix is needed —
+# unlike Day-01's rev-01-tian1 / rev-03-tian2 and Day-02's char-02-bian /
+# char-04-bian4. (能 néng shares toneless "neng" with Day-07's
+# char-05-neng — that IS the same file being reused, not a collision.)
+# Order: 10 single characters (能 reused, not generated), 4 words,
+#         4 example sentences (sent-02 reused, not generated),
+#         7 grammar examples, 5 scramble targets, 1 reading passage.
+# --- 01-10: single characters (char; 能 is reuse, not generated) ---
+感
+冒
+高
+看
+病
+可
+拉
+肚
+子
+# --- 11-14: words (word) ---
+感冒
+看病
+可能
+拉肚子
+# --- 15-18: example sentences (sent; sent-02 is reuse, not generated) ---
+天气冷了，我感冒了。
+我头疼，去医院看病。
+明天可能下雨。
+他吃坏东西，拉肚子了。
+# --- 19-25: grammar examples (gram: 5 x 要……了 + 2 x 离合动词) ---
+他马上要去看病了。
+他快要去学校了。
+他明天就要去看病了。
+我今天就要去看病了。
+他要去看病了。
+他去医院看了病，现在很舒服。
+他看了病，今天没有去学校。
+# --- 26-30: scramble targets (scr: scr-01 = gram-scr-2 in Bài 4; scr-02..05 = Bài 6 scr-1..4) ---
+他明天就要去学校了。
+我感冒了，可能不能去学校，医生说我感冒了。
+他要去看病，明天可能很忙，不能去学校。
+他看了病， 可能感冒了， 今天没有去学校。
+我马上要去看病，医生说我可能感冒了。
+# --- 31: reading passage (read-passage, ONE file) ---
+我感冒了，还拉肚子，不能去学校。我去看病，医生说我感冒了。医生说，我应该在家睡觉，也应该喝水。明天我可能还不能去学校，我要给老师打电话。我告诉老师，我感冒了，明天不能去学校。
