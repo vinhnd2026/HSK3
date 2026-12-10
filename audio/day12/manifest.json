@@ -1,0 +1,226 @@
+{
+ "day": "day12",
+ "narrationVoice": "evan-zhao",
+ "dialogueVoices": {
+  "hong": "yu-ting",
+  "ming": "evan-zhao"
+ },
+ "clips": [
+  {
+   "file": "audio/day12/char-01-liang.mp3",
+   "kind": "char",
+   "speaker": "evan-zhao",
+   "text": "量"
+  },
+  {
+   "file": "audio/day12/char-02-niu.mp3",
+   "kind": "char",
+   "speaker": "evan-zhao",
+   "text": "牛"
+  },
+  {
+   "file": "audio/day12/char-03-nai.mp3",
+   "kind": "char",
+   "speaker": "evan-zhao",
+   "text": "奶"
+  },
+  {
+   "file": "audio/day12/char-04-shu.mp3",
+   "kind": "char",
+   "speaker": "evan-zhao",
+   "text": "舒"
+  },
+  {
+   "file": "audio/day12/char-06-teng.mp3",
+   "kind": "char",
+   "speaker": "evan-zhao",
+   "text": "疼"
+  },
+  {
+   "file": "audio/day12/char-07-ti.mp3",
+   "kind": "char",
+   "speaker": "evan-zhao",
+   "text": "体"
+  },
+  {
+   "file": "audio/day12/char-08-wen.mp3",
+   "kind": "char",
+   "speaker": "evan-zhao",
+   "text": "温"
+  },
+  {
+   "file": "audio/day12/word-01-niunai.mp3",
+   "kind": "word",
+   "speaker": "evan-zhao",
+   "text": "牛奶"
+  },
+  {
+   "file": "audio/day12/word-02-shufu.mp3",
+   "kind": "word",
+   "speaker": "evan-zhao",
+   "text": "舒服"
+  },
+  {
+   "file": "audio/day12/word-03-tiwen.mp3",
+   "kind": "word",
+   "speaker": "evan-zhao",
+   "text": "体温"
+  },
+  {
+   "file": "audio/day12/sent-01-ma-ma-gei-wo-liang-ti-wen.mp3",
+   "kind": "sent",
+   "speaker": "evan-zhao",
+   "text": "妈妈给我量体温。"
+  },
+  {
+   "file": "audio/day12/sent-02-zao-shang-wo-he-yi-bei-niu-nai.mp3",
+   "kind": "sent",
+   "speaker": "evan-zhao",
+   "text": "早上我喝一杯牛奶。"
+  },
+  {
+   "file": "audio/day12/sent-03-zhe-zhang-chuang-hen-shu-fu.mp3",
+   "kind": "sent",
+   "speaker": "evan-zhao",
+   "text": "这张床很舒服。"
+  },
+  {
+   "file": "audio/day12/sent-04-wo-de-tou-hen-teng.mp3",
+   "kind": "sent",
+   "speaker": "evan-zhao",
+   "text": "我的头很疼。"
+  },
+  {
+   "file": "audio/day12/sent-05-ta-de-ti-wen-shi-san-shi-jiu-du.mp3",
+   "kind": "sent",
+   "speaker": "evan-zhao",
+   "text": "他的体温是三十九度。"
+  },
+  {
+   "file": "audio/day12/gram-01-ta-qu-dao-xue-xiao.mp3",
+   "kind": "gram",
+   "speaker": "evan-zhao",
+   "text": "他去到学校。"
+  },
+  {
+   "file": "audio/day12/gram-02-ta-gong-zuo-wan-qu-xue-xiao.mp3",
+   "kind": "gram",
+   "speaker": "evan-zhao",
+   "text": "他工作完，去学校。"
+  },
+  {
+   "file": "audio/day12/gram-03-ta-zhu-ce-wan-wei-xin.mp3",
+   "kind": "gram",
+   "speaker": "evan-zhao",
+   "text": "他注册完微信。"
+  },
+  {
+   "file": "audio/day12/gram-04-ta-qu-dao-shang-dian.mp3",
+   "kind": "gram",
+   "speaker": "evan-zhao",
+   "text": "他去到商店。"
+  },
+  {
+   "file": "audio/day12/gram-05-ta-xue-xi-wan-qu-xue-xiao.mp3",
+   "kind": "gram",
+   "speaker": "evan-zhao",
+   "text": "他学习完，去学校。"
+  },
+  {
+   "file": "audio/day12/gram-06-ta-zhan-zhu.mp3",
+   "kind": "gram",
+   "speaker": "evan-zhao",
+   "text": "他站住。"
+  },
+  {
+   "file": "audio/day12/scr-01-ta-fa-le-shao-ma-ma-gei-ta-liang-ti-wen-ta-he-le-niu-nai-jue-de-hen-shu-fu.mp3",
+   "kind": "scr",
+   "speaker": "evan-zhao",
+   "text": "他发了烧，妈妈给他量体温，他喝了牛奶，觉得很舒服。"
+  },
+  {
+   "file": "audio/day12/scr-02-zao-shang-wo-he-le-yi-bei-niu-nai-jue-de-hen-shu-fu-wo-hen-gao-xing.mp3",
+   "kind": "scr",
+   "speaker": "evan-zhao",
+   "text": "早上我喝了一杯牛奶，觉得很舒服，我很高兴。"
+  },
+  {
+   "file": "audio/day12/scr-03-wo-hen-teng-bu-neng-qu-xue-xiao-ma-ma-gei-wo-liang-ti-wen-ti-wen-hen-gao.mp3",
+   "kind": "scr",
+   "speaker": "evan-zhao",
+   "text": "我很疼，不能去学校，妈妈给我量体温，体温很高。"
+  },
+  {
+   "file": "audio/day12/scr-04-wo-kan-jian-yi-sheng-le-ta-shuo-wo-de-ti-wen-bu-gao-hen-shu-fu.mp3",
+   "kind": "scr",
+   "speaker": "evan-zhao",
+   "text": "我看见医生了，他说我的体温不高，很舒服。"
+  },
+  {
+   "file": "audio/day12/read-passage-wo-hen-teng-bu-neng-qu-xue-xiao.mp3",
+   "kind": "read-passage",
+   "speaker": "evan-zhao",
+   "text": "我很疼，不能去学校。妈妈给我量体温，我的体温很高。我喝了一杯牛奶，觉得舒服一点儿。妈妈说，我应该在家睡觉。明天我可能不疼了，可以去学校。"
+  },
+  {
+   "file": "audio/day12/dlg-01-ming.mp3",
+   "kind": "dlg",
+   "speaker": "evan-zhao",
+   "text": "你怎么了？你不舒服吗？"
+  },
+  {
+   "file": "audio/day12/dlg-02-hong.mp3",
+   "kind": "dlg",
+   "speaker": "yu-ting",
+   "text": "我的肚子很疼，我想在家睡觉。"
+  },
+  {
+   "file": "audio/day12/dlg-03-ming.mp3",
+   "kind": "dlg",
+   "speaker": "evan-zhao",
+   "text": "你发烧了吗？你看医生了吗？"
+  },
+  {
+   "file": "audio/day12/dlg-04-hong.mp3",
+   "kind": "dlg",
+   "speaker": "yu-ting",
+   "text": "我没有发烧。妈妈给我量了体温，体温不高。"
+  },
+  {
+   "file": "audio/day12/dlg-05-ming.mp3",
+   "kind": "dlg",
+   "speaker": "evan-zhao",
+   "text": "你吃东西了吗？"
+  },
+  {
+   "file": "audio/day12/dlg-06-hong.mp3",
+   "kind": "dlg",
+   "speaker": "yu-ting",
+   "text": "没有。我喝了一点儿牛奶，现在很舒服哇。"
+  },
+  {
+   "file": "audio/day12/dlg-07-ming.mp3",
+   "kind": "dlg",
+   "speaker": "evan-zhao",
+   "text": "你想吃蛋糕吗？我给你买。"
+  },
+  {
+   "file": "audio/day12/dlg-08-hong.mp3",
+   "kind": "dlg",
+   "speaker": "yu-ting",
+   "text": "不吃，谢谢。我肚子疼，只想喝水。"
+  },
+  {
+   "file": "audio/day12/dlg-09-ming.mp3",
+   "kind": "dlg",
+   "speaker": "evan-zhao",
+   "text": "好，你喝水吧，好好睡觉。明天你去学校吗？"
+  },
+  {
+   "file": "audio/day12/dlg-10-hong.mp3",
+   "kind": "dlg",
+   "speaker": "yu-ting",
+   "text": "去。明天我们在学校见，谢谢你来看我呀。"
+  }
+ ]
+}

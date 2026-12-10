@@ -1,0 +1,50 @@
+{
+ "id": "day12-dialogue",
+ "note": "HSK3 Day-12 dialogue (Bài 8), 10 turns. Dialogue mode, Eleven v4, no voice tags. Speakers: ming = 小明 = Evan Zhao (male); hong = 小红 = Yu-Ting (female). One speaker card per turn, in order; type only that turn's text. No turn is a copy — all 10 are new (checked against day01/day02/day03/day04/day05/day06/day07/day08/day09/day10/day11 manifests). Starts on 小明, ends on 小红 (Day-11 started AND ended on 小明; Day-10 started/ended on 小红). Turn 6 keeps the colloquial particle 哇 verbatim and has 一点儿 (erhua): Day-10's 早点儿 took 5 failed full takes (4 v4 + 1 v3, 点 0.14–0.16 s, F3 2700–4500 Hz, no lowering) before a standalone 早点儿 clip (点儿 ~0.24 s, F3 falls 3200→1894 Hz) was spliced into the v4 original — but Day-11's 一点儿 passed on the first take (F3 tail 1449–1781 Hz). Check the 儿 in 一点儿 with F0/F3 at install time (real 点儿 ~0.25–0.35 s, F3 drops to ~1500–2000 Hz); if the full turn keeps dropping it, generate standalone 一点儿 and splice (Day-10 method). Turn 10 keeps 呀 verbatim (like Day-10 turn 11, Day-11 turn 10's 哇).",
+ "turns": [
+  {
+   "sp": "ming",
+   "zh": "你怎么了？你不舒服吗？"
+  },
+  {
+   "sp": "hong",
+   "zh": "我的肚子很疼，我想在家睡觉。"
+  },
+  {
+   "sp": "ming",
+   "zh": "你发烧了吗？你看医生了吗？"
+  },
+  {
+   "sp": "hong",
+   "zh": "我没有发烧。妈妈给我量了体温，体温不高。"
+  },
+  {
+   "sp": "ming",
+   "zh": "你吃东西了吗？"
+  },
+  {
+   "sp": "hong",
+   "zh": "没有。我喝了一点儿牛奶，现在很舒服哇。"
+  },
+  {
+   "sp": "ming",
+   "zh": "你想吃蛋糕吗？我给你买。"
+  },
+  {
+   "sp": "hong",
+   "zh": "不吃，谢谢。我肚子疼，只想喝水。"
+  },
+  {
+   "sp": "ming",
+   "zh": "好，你喝水吧，好好睡觉。明天你去学校吗？"
+  },
+  {
+   "sp": "hong",
+   "zh": "去。明天我们在学校见，谢谢你来看我呀。"
+  }
+ ],
+ "voices": {
+  "hong": "yu-ting",
+  "ming": "evan-zhao"
+ }
+}

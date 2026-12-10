@@ -1,0 +1,93 @@
+# GEN-NARRATION — HSK3 Day-12 — 26 items, ONE per line, in EXACT order
+# Voice: Evan Zhao (male) — model: eleven_v4 — single-voice TTS (ElevenLabs Text-to-Speech)
+# METHOD (same as Day-01/Day-02/Day-04/Day-05/Day-06/Day-07/Day-08/Day-09/Day-10/Day-11): generate EACH line as its OWN file,
+# one line at a time — paste one line, generate, download, move to the next line.
+# Do NOT paste all lines in one generation and do NOT slice a long file afterwards:
+# the sliced version left stray sounds and clipped single syllables on Day-03.
+# (Exception, Day-05 lesson: extracting a word from an in-context v4 sentence
+# file works when there is a real silence gap at the cut points and F0 + spectrum
+# confirm the cut — see Day-05 README, 一定, Day-06 README, 心, Day-07
+# README, 能/容, Day-08 README, 网 (marginal pass after 17 attempts),
+# Day-09 README, 种 (cut from scr-03), and Day-10 README, dlg-10's 早点儿
+# (standalone clip spliced into the v4 original after 5 full takes dropped
+# the 儿). Only use it if an isolated word keeps failing after v3 retakes +
+# History Gen-2 takes. Reliable cut method: decode source to wav with ffmpeg,
+# slice in numpy, 15 ms fades in numpy, encode mp3 with libmp3lame — ffmpeg
+# -ss/-to AFTER -i silently produced all-zero files.)
+# File for each line (same order as the lines below) — see manifest.json for the full map:
+#   01-08 char (NO char-05: 服 reuses Day-06's verified char-07-fu.mp3 —
+#     Day-06's isolated 服 fú, verified tone 2, live since Day-06. The page map
+#     points speak('服') at audio/day06/char-07-fu.mp3, same reuse rule as
+#     Day-11's 能 reusing Day-07's char-05-neng, Day-10's 发 reusing
+#     Day-06's char-06-fa and Day-09's 一 reusing Day-05's char-05-yi):
+#     char-01-liang / char-02-niu / char-03-nai / char-04-shu /
+#     char-06-teng / char-07-ti / char-08-wen
+#     (服 is fú tone 2 in both 服务 and 舒服; the char clip is the citation
+#     tone, the word clip 舒服 carries the connected pronunciation — same
+#     split as Day-11's 子: citation zǐ vs neutral zi in 拉肚子/肚子.)
+#   09-11 word: word-01-niunai / word-02-shufu / word-03-tiwen
+#     (NO word line for 量 or 疼: they are single-character words and use
+#     the char clips char-01-liang / char-06-teng — same rule as Day-11's 高,
+#     Day-10's 第/度, Day-09's 种, Day-08's 下, Day-07's 卡/能, Day-06's
+#     得/发, Day-05's 新/站 and Day-04's 山.)
+#   12-16 sent: sent-01-ma-ma-gei-wo-liang-ti-wen /
+#     sent-02-zao-shang-wo-he-yi-bei-niu-nai /
+#     sent-03-zhe-zhang-chuang-hen-shu-fu /
+#     sent-04-wo-de-tou-hen-teng /
+#     sent-05-ta-de-ti-wen-shi-san-shi-jiu-du
+#     (sent-01 and sent-03 are also the two Bài 2 listening items.)
+#   17-22 gram (6: 结果补语 V + 完/到/见/住/对/错):
+#     gram-01-ta-qu-dao-xue-xiao / gram-02-ta-gong-zuo-wan-qu-xue-xiao /
+#     gram-03-ta-zhu-ce-wan-wei-xin / gram-04-ta-qu-dao-shang-dian /
+#     gram-05-ta-xue-xi-wan-qu-xue-xiao / gram-06-ta-zhan-zhu
+#   23-26 scr (4: Bài 6 scr-1..4 — Bài 4 has NO scramble box this day,
+#     unlike Day-06/07/10/11, so there is no gram-scr-2 target):
+#     scr-01-ta-fa-le-shao-ma-ma-gei-ta-liang-ti-wen-ta-he-le-niu-nai-jue-de-hen-shu-fu /
+#     scr-02-zao-shang-wo-he-le-yi-bei-niu-nai-jue-de-hen-shu-fu-wo-hen-gao-xing /
+#     scr-03-wo-hen-teng-bu-neng-qu-xue-xiao-ma-ma-gei-wo-liang-ti-wen-ti-wen-hen-gao /
+#     scr-04-wo-kan-jian-yi-sheng-le-ta-shuo-wo-de-ti-wen-bu-gao-hen-shu-fu
+#   27 read-passage: read-passage-wo-hen-teng-bu-neng-qu-xue-xiao (ONE file, whole passage read straight through)
+# NOTE: no rev lines — Day-12's Bài 1 review answers (感冒 高 看病 可能 拉肚子)
+# are Day-11's clips (audio/day11/word-01-ganmao, char-03-gao, word-02-kanbing,
+# word-03-keneng, word-04-laduzi); the page map points at the audio/day11/
+# files (see README). No new rev files.
+# NOTE: the 8 chars share no toneless pinyin (liang/niu/nai/shu/fu/teng/ti/wen
+# are all distinct), so no tone-number suffix is needed — unlike Day-01's
+# rev-01-tian1 / rev-03-tian2 and Day-02's char-02-bian / char-04-bian4.
+# (服 fú shares toneless "fu" with Day-06's char-07-fu — that IS the same
+# file being reused, not a collision.)
+# Order: 7 single characters (服 reused, not generated), 3 words,
+#         5 example sentences, 6 grammar examples, 4 scramble targets,
+#         1 reading passage.
+# --- 01-08: single characters (char; 服 is reuse, not generated) ---
+量
+牛
+奶
+舒
+疼
+体
+温
+# --- 09-11: words (word) ---
+牛奶
+舒服
+体温
+# --- 12-16: example sentences (sent) ---
+妈妈给我量体温。
+早上我喝一杯牛奶。
+这张床很舒服。
+我的头很疼。
+他的体温是三十九度。
+# --- 17-22: grammar examples (gram: 结果补语) ---
+他去到学校。
+他工作完，去学校。
+他注册完微信。
+他去到商店。
+他学习完，去学校。
+他站住。
+# --- 23-26: scramble targets (scr: Bài 6 scr-1..4) ---
+他发了烧，妈妈给他量体温，他喝了牛奶，觉得很舒服。
+早上我喝了一杯牛奶，觉得很舒服，我很高兴。
+我很疼，不能去学校，妈妈给我量体温，体温很高。
+我看见医生了，他说我的体温不高，很舒服。
+# --- 27: reading passage (read-passage, ONE file) ---
+我很疼，不能去学校。妈妈给我量体温，我的体温很高。我喝了一杯牛奶，觉得舒服一点儿。妈妈说，我应该在家睡觉。明天我可能不疼了，可以去学校。
