@@ -1,0 +1,76 @@
+# GEN-NARRATION — HSK3 Day-06 — 29 items, ONE per line, in EXACT order
+# Voice: Evan Zhao (male) — model: eleven_v4 — single-voice TTS (ElevenLabs Text-to-Speech)
+# METHOD (same as Day-01/Day-02/Day-04/Day-05): generate EACH line as its OWN file,
+# one line at a time — paste one line, generate, download, move to the next line.
+# Do NOT paste all lines in one generation and do NOT slice a long file afterwards:
+# the sliced version left stray sounds and clipped single syllables on Day-03.
+# (Exception, Day-05 lesson: extracting a word from an in-context v4 sentence
+# file works when there is a real silence gap at the cut points and F0 + spectrum
+# confirm the cut — see Day-05 README, 一定. Only use it if an isolated word
+# keeps failing after v3 retakes + History Gen-2 takes.)
+# File for each line (same order as the lines below) — see manifest.json for the full map:
+#   01-08 char: char-01-chong / char-02-zhi / char-03-dan / char-04-xin /
+#     char-05-de / char-06-fa / char-07-fu / char-08-wu
+#   09-11 word: word-01-chongzhi / word-02-danxin / word-03-fuwu
+#     (NO word lines for 得 and 发: they are single-character words and use
+#     the char clips char-05-de / char-06-fa — same rule as Day-05's 新/站
+#     and Day-04's 山.)
+#   12-16 sent: sent-01-wo-yao-gei-shouji-chongzhi / sent-02-bie-danxin-wo-hen-hao /
+#     sent-03-wo-jintian-dei-qu-xuexiao / sent-04-wo-fa-duanxin-gei-ni /
+#     sent-05-zheli-de-fuwu-hen-hao
+#   17-23 gram: gram-01-ta-gongzuo-de-hen-hao / gram-02-ta-xuexi-de-hen-hao /
+#     gram-03-ta-fuwu-de-hen-hao / gram-04-ta-gongzuo-de-feichang-hao /
+#     gram-05-ta-xuexi-de-bu-hao / gram-06-ta-dan-le-xin-hen-chang-shijian-shui-bu-zhao-jiao /
+#     gram-07-ta-dan-guo-xin-xianzai-bu-danxin-le
+#   24-28 scr: scr-01-ta-xuexi-de-hen-hao-gongzuo-de-feichang-hao /
+#     scr-02-wo-hen-danxin-shouji / scr-03-wo-mama-fa-lai-dongxi /
+#     scr-04-ta-dan-le-xin / scr-05-wo-hen-danxin-yinwei-wo-shuo-de-bu-hao
+#   29 read-passage: read-passage-wo-jia-zai-chengshi-de-beibian (ONE file, whole passage read straight through)
+# NOTE: no rev lines — Day-06's Bài 1 review answers (小学 新 新鲜 一定 站)
+# are Day-05's clips (audio/day05/word-01-xiaoxue, char-03-xin,
+# word-02-xinxian, word-03-yiding, char-07-zhan); the page map points at
+# the audio/day05/ files (see README). No new rev files.
+# NOTE: single characters share no toneless pinyin here (chong/zhi/dan/xin/
+# de/fa/fu/wu are all distinct), so no tone-number suffix is needed —
+# unlike Day-01's rev-01-tian1 / rev-03-tian2 and Day-02's
+# char-02-bian / char-04-bian4. (心 xīn shares toneless "xin" with Day-05's
+# 新, but filenames live in different day folders — no collision.)
+# NOTE: 得 is taught as děi (tone 3, "must") in the word section; the gram
+# examples use it as neutral de (complement marker). The char clip is děi.
+# Order: 8 single characters, 3 words, 5 example sentences,
+#         7 grammar examples, 5 scramble targets, 1 reading passage.
+# --- 01-08: single characters (char) ---
+充
+值
+担
+心
+得
+发
+服
+务
+# --- 09-11: words (word) ---
+充值
+担心
+服务
+# --- 12-16: example sentences (sent) ---
+我要给手机充值。
+别担心，我很好。
+我今天得去学校。
+我发短信给你。
+这里的服务很好。
+# --- 17-23: grammar examples (gram, 程度补语 V + 得 + adj) ---
+他工作得很好。
+他学习得很好。
+他服务得很好。
+他工作得非常好。
+他学习得不好。
+他担了心，很长时间睡不着觉。
+他担过心，现在不担心了。
+# --- 24-28: scramble targets (scr) ---
+他学习得很好工作得非常好。
+我很担心手机，我得去商店给手机充值，服务很好。
+我妈妈发来东西，我很高兴，我不担心了。
+他担了心，得去商店给手机充值，那儿的服务很好。
+我很担心，因为我说得不好，写得也不快。
+# --- 29: reading passage (read-passage, ONE file) ---
+我家在城市的北边，离小学很近。商店在东边，东西很新鲜，服务也很好。我妈妈在商店买东西，她很担心手机没钱。我得去给妈妈的手机充值，手机很方便。老家在南方的农村，那儿有山，有田野。妈妈在商店买东西，她很高兴，因为东西很新鲜。妈妈的手机没钱了，她很担心，我去给她充值。老家的山很大，田野也很大，我很喜欢老家。
