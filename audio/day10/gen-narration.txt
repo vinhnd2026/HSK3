@@ -1,0 +1,108 @@
+# GEN-NARRATION — HSK3 Day-10 — 30 items, ONE per line, in EXACT order
+# Voice: Evan Zhao (male) — model: eleven_v4 — single-voice TTS (ElevenLabs Text-to-Speech)
+# METHOD (same as Day-01/Day-02/Day-04/Day-05/Day-06/Day-07/Day-08/Day-09): generate EACH line as its OWN file,
+# one line at a time — paste one line, generate, download, move to the next line.
+# Do NOT paste all lines in one generation and do NOT slice a long file afterwards:
+# the sliced version left stray sounds and clipped single syllables on Day-03.
+# (Exception, Day-05 lesson: extracting a word from an in-context v4 sentence
+# file works when there is a real silence gap at the cut points and F0 + spectrum
+# confirm the cut — see Day-05 README, 一定, Day-06 README, 心, Day-07
+# README, 能/容, Day-08 README, 网 (marginal pass after 17 attempts),
+# and Day-09 README, 种 (cut from scr-03).
+# Only use it if an isolated word keeps failing after v3 retakes + History
+# Gen-2 takes. Reliable cut method: decode source to wav with ffmpeg, slice
+# in numpy, 15 ms fades in numpy, encode mp3 with libmp3lame — ffmpeg
+# -ss/-to AFTER -i silently produced all-zero files.)
+# File for each line (same order as the lines below) — see manifest.json for the full map:
+#   01-07 char (NO char-07: 发 reuses Day-06's verified char-06-fa.mp3 —
+#     MARGINAL pass on Day-06 (loud-core F0 monotone decline 150→130 Hz,
+#     no end rise); see README. The page map points speak('发')
+#     at audio/day06/char-06-fa.mp3, same reuse rule as Day-09's 一
+#     reusing Day-05's char-05-yi and Day-04's dialogue turn 1 copying
+#     Day-02's dlg-01-ming):
+#     char-01-da / char-02-zhen / char-03-dan / char-04-gao /
+#     char-05-di / char-06-du / char-08-shao
+#   08-10 word: word-01-dazhen / word-02-dangao / word-03-fashao
+#     (NO word line for 第 / 度: they are single-character words and use
+#     the char clips char-05-di / char-06-du — same rule as Day-09's 种,
+#     Day-08's 下, Day-07's 卡/能, Day-06's 得/发, Day-05's 新/站
+#     and Day-04's 山.)
+#   11-15 sent: sent-01-hai-zi-sheng-bing-le-yi-sheng-gei-ta-da-zhen /
+#     sent-02-jin-tian-shi-wo-de-sheng-ri-wo-chi-dan-gao /
+#     sent-03-wo-shi-di-yi-ge-dao-jiao-shi-de /
+#     sent-04-jin-tian-san-shi-du-hen-re /
+#     sent-05-ta-fa-shao-le-bu-neng-qu-xue-xiao
+#   16-24 gram (9: 5 x 正在/在 + 4 x 离合动词 separable-verb examples):
+#     gram-01-wo-zheng-zai-xue-xi / gram-02-ta-zai-gong-zuo /
+#     gram-03-wo-zheng-zai-shang-wang /
+#     gram-04-lao-shi-zai-jie-shao-xue-xiao /
+#     gram-05-ta-zai-xue-xiao-xue-xi /
+#     gram-06-ta-qu-yi-yuan-da-le-zhen-xian-zai-hen-teng /
+#     gram-07-ta-da-le-yi-zhen-jiu-bu-teng-le /
+#     gram-08-ta-fa-le-shao-jin-tian-mei-you-qu-xue-xiao /
+#     gram-09-hai-zi-fa-le-gao-shao-ma-ma-hen-dan-xin-ta
+#     (gram-06..09 are the 离合动词 examples: shown as gram-ex in the
+#     打针/发烧 word sections AND repeated in Bài 4's 离合动词 box —
+#     same classification as Day-06's gram-06/07 担 sentences, which
+#     were shown in Bài 4 AND repeated in the 担心 word section.)
+#   25-29 scr (5: scr-01 = gram-scr-2 target in Bài 4, cf. Day-06/07
+#     convention; scr-02..05 = Bài 6 scr-1..4):
+#     scr-01-lao-shi-zai-xue-xiao-gong-zuo /
+#     scr-02-hai-zi-fa-le-shao-yi-sheng-gei-ta-da-le-zhen-jin-tian-mei-you-qu-xue-xiao /
+#     scr-03-ta-zheng-zai-chi-dan-gao-jin-tian-shi-ta-de-sheng-ri-ta-shi-di-yi-ge-chi-dan-gao-de /
+#     scr-04-jin-tian-shi-ta-de-sheng-ri-ta-fa-shao-le-san-shi-ba-du-ta-xiang-chi-dan-gao-ma-ma-shuo-bu-neng-chi /
+#     scr-05-ma-ma-zheng-zai-gei-hai-zi-da-zhen-hai-zi-zheng-zai-chi-dan-gao-hai-zi-hen-gao-xing
+#     (scr-02's data-target in the HTML literally contains spaces after
+#     the commas: "孩子发了烧， 医生给他打了针， 今天没有去学校。" —
+#     the word bank even has " " space tokens. Generate the sentence as
+#     written; at Whisper verification, strip spaces before comparing.)
+#   30 read-passage: read-passage-hai-zi-fa-shao-le-yi-sheng-gei-ta-da-zhen (ONE file, whole passage read straight through)
+# NOTE: no rev lines — Day-10's Bài 1 review answers (需要 一……就…… 应该 种 注册)
+# are Day-09's clips (audio/day09/word-01-xuyao, word-02-yinggai,
+# word-03-zhuce, char-07-zhong); the page map points at the audio/day09/
+# files (see README). 一……就…… has NO clip (pattern, not a contiguous
+# word — same as Day-09). No new rev files.
+# NOTE: the 8 chars share no toneless pinyin (da/zhen/dan/gao/di/du/fa/
+# shao are all distinct), so no tone-number suffix is needed — unlike
+# Day-01's rev-01-tian1 / rev-03-tian2 and Day-02's char-02-bian /
+# char-04-bian4. (发 fā shares toneless "fa" with Day-06's char-06-fa —
+# that IS the same file being reused, not a collision.)
+# Order: 7 single characters (发 reused, not generated), 3 words,
+#         5 example sentences, 9 grammar examples, 5 scramble targets,
+#         1 reading passage.
+# --- 01-07: single characters (char; 发 is reuse, not generated) ---
+打
+针
+蛋
+糕
+第
+度
+烧
+# --- 08-10: words (word) ---
+打针
+蛋糕
+发烧
+# --- 11-15: example sentences (sent) ---
+孩子生病了，医生给他打针。
+今天是我的生日，我吃蛋糕。
+我是第一个到教室的。
+今天三十度，很热。
+他发烧了，不能去学校。
+# --- 16-24: grammar examples (gram: 5 x 正在/在 + 4 x 离合动词) ---
+我正在学习。
+他在工作。
+我正在上网。
+老师在介绍学校。
+他在学校学习。
+他去医院打了针，现在很疼。
+他打了一针，就不疼了。
+他发了烧，今天没有去学校。
+孩子发了高烧，妈妈很担心他。
+# --- 25-29: scramble targets (scr: scr-01 = gram-scr-2 in Bài 4; scr-02..05 = Bài 6 scr-1..4) ---
+老师在学校工作。
+孩子发了烧， 医生给他打了针， 今天没有去学校。
+他正在吃蛋糕，今天是他的生日，他是第一个吃蛋糕的。
+今天是他的生日，他发烧了，三十八度，他想吃蛋糕，妈妈说不能吃。
+妈妈正在给孩子打针，孩子正在吃蛋糕，孩子很高兴。
+# --- 30: reading passage (read-passage, ONE file) ---
+孩子发烧了，医生给他打针。他发烧了，不能去学校。今天是他的生日，他在家吃蛋糕。朋友来看他，他很高兴。他今天在家睡觉，明天去学校。
