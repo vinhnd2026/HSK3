@@ -1,0 +1,62 @@
+# GEN-NARRATION — HSK3 Day-05 — 25 items, ONE per line, in EXACT order
+# Voice: Evan Zhao (male) — model: eleven_v4 — single-voice TTS (ElevenLabs Text-to-Speech)
+# METHOD (same as Day-01/Day-02/Day-04): generate EACH line as its OWN file,
+# one line at a time — paste one line, generate, download, move to the next line.
+# Do NOT paste all lines in one generation and do NOT slice a long file afterwards:
+# the sliced version left stray sounds and clipped single syllables on Day-03.
+# File for each line (same order as the lines below) — see manifest.json for the full map:
+#   01-07 char: char-01-xiao / char-02-xue / char-03-xin / char-04-xian /
+#     char-05-yi / char-06-ding / char-07-zhan
+#   08-10 word: word-01-xiaoxue / word-02-xinxian / word-03-yiding
+#     (NO word lines for 新 and 站: they are single-character words and use
+#     the char clips char-03-xin / char-07-zhan — same rule as Day-04's 山.)
+#   11-15 sent: sent-01-wo-meimei-zai-xiaoxue-xuexi / sent-02-zhe-shi-yi-ben-xinshu /
+#     sent-03-zheli-de-yu-hen-xinxian / sent-04-ni-yiding-yao-lai /
+#     sent-05-huoche-zhan-zai-dongbian
+#   16-20 gram: gram-01-ta-yiqian-qu-guo-zhongguo / gram-02-ta-yiqian-qu-guo-xiaoxue /
+#     gram-03-ta-yiqian-xuexi-guo / gram-04-wo-yiqian-qu-guo-xuexiao /
+#     gram-05-wo-meiyou-qu-guo-xuexiao
+#   21-24 scr: scr-01-wo-qu-guo-xin-xiaoxue / scr-02-ni-yiding-yao-lai-wo-de-xuexiao /
+#     scr-03-huoche-zhan-zai-xibian / scr-04-wo-chi-guo-xinxian-de-dongxi
+#   25 read-passage: read-passage-wo-de-laojia-zai-nanfang-de-nongcun (ONE file, whole paragraph read straight through)
+# NOTE: no rev lines — Day-05's Bài 1 review answers (山 商店 生活 田野 西边)
+# are Day-04's clips (audio/day04/char-01-shan, word-01-shangdian,
+# word-02-shenghuo, word-03-tianye, word-04-xibian); the page map points at
+# the audio/day04/ files (see README). No new rev files.
+# NOTE: single characters share no toneless pinyin here (xiao/xue/xin/xian/
+# yi/ding/zhan are all distinct), so no tone-number suffix is needed —
+# unlike Day-01's rev-01-tian1 / rev-03-tian2 and Day-02's
+# char-02-bian / char-04-bian4.
+# Order: 7 single characters, 3 words, 5 example sentences,
+#         5 grammar examples, 4 scramble targets, 1 reading passage.
+# --- 01-07: single characters (char) ---
+小
+学
+新
+鲜
+一
+定
+站
+# --- 08-10: words (word) ---
+小学
+新鲜
+一定
+# --- 11-15: example sentences (sent) ---
+我妹妹在小学学习。
+这是一本新书。
+这里的鱼很新鲜。
+你一定要来。
+火车站在东边。
+# --- 16-20: grammar examples (gram, 过) ---
+他以前去过中国。
+他以前去过小学。
+他以前学习过。
+我以前去过学校。
+我没有去过学校。
+# --- 21-24: scramble targets (scr, Bài 6) ---
+我去过新小学，那儿的东西很新鲜，我每天去小学。
+你一定要来我的学校，学校很新，火车站在东边，离学校很近。
+火车站在西边，离学校很近，我一定去火车站。
+我吃过新鲜的东西，也去过火车站，很高兴。
+# --- 25: reading passage (read-passage, ONE file) ---
+我的老家在南方的农村，那里有山，也有田野。现在我在城市生活，城市很热闹，交通也很方便。我家在城市的北边，我家前面是小学，离新商店也不远。他家在南边，我家在北边，山边的商店离我们家很近。小明学习汉语，他学了东、西、南、北。商店在东边，小学在西边，东西都很新鲜。地铁站在东边，离我家很近，我每天去地铁站坐地铁。北方的环境很好，我很喜欢北方。我一定去新商店买东西，因为那里的东西很新鲜。
