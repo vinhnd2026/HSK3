@@ -1,0 +1,262 @@
+{
+  "day": "day08",
+  "narrationVoice": "evan-zhao",
+  "dialogueVoices": {
+    "ming": "evan-zhao",
+    "hong": "yu-ting"
+  },
+  "clips": [
+    {
+      "file": "audio/day08/char-01-shang.mp3",
+      "kind": "char",
+      "speaker": "evan-zhao",
+      "text": "上"
+    },
+    {
+      "file": "audio/day08/char-02-wang.mp3",
+      "kind": "char",
+      "speaker": "evan-zhao",
+      "text": "网"
+    },
+    {
+      "file": "audio/day08/char-03-shou.mp3",
+      "kind": "char",
+      "speaker": "evan-zhao",
+      "text": "手"
+    },
+    {
+      "file": "audio/day08/char-04-xie.mp3",
+      "kind": "char",
+      "speaker": "evan-zhao",
+      "text": "写"
+    },
+    {
+      "file": "audio/day08/char-05-shu.mp3",
+      "kind": "char",
+      "speaker": "evan-zhao",
+      "text": "输"
+    },
+    {
+      "file": "audio/day08/char-06-ru.mp3",
+      "kind": "char",
+      "speaker": "evan-zhao",
+      "text": "入"
+    },
+    {
+      "file": "audio/day08/char-07-fa.mp3",
+      "kind": "char",
+      "speaker": "evan-zhao",
+      "text": "法"
+    },
+    {
+      "file": "audio/day08/char-08-wei.mp3",
+      "kind": "char",
+      "speaker": "evan-zhao",
+      "text": "微"
+    },
+    {
+      "file": "audio/day08/char-09-xin.mp3",
+      "kind": "char",
+      "speaker": "evan-zhao",
+      "text": "信"
+    },
+    {
+      "file": "audio/day08/char-10-xia.mp3",
+      "kind": "char",
+      "speaker": "evan-zhao",
+      "text": "下"
+    },
+    {
+      "file": "audio/day08/word-01-shangwang.mp3",
+      "kind": "word",
+      "speaker": "evan-zhao",
+      "text": "上网"
+    },
+    {
+      "file": "audio/day08/word-02-shouxie.mp3",
+      "kind": "word",
+      "speaker": "evan-zhao",
+      "text": "手写"
+    },
+    {
+      "file": "audio/day08/word-03-shurufa.mp3",
+      "kind": "word",
+      "speaker": "evan-zhao",
+      "text": "输入法"
+    },
+    {
+      "file": "audio/day08/word-04-weixin.mp3",
+      "kind": "word",
+      "speaker": "evan-zhao",
+      "text": "微信"
+    },
+    {
+      "file": "audio/day08/sent-01-wo-mei-tian-shang-wang-xue-xi.mp3",
+      "kind": "sent",
+      "speaker": "evan-zhao",
+      "text": "我每天上网学习。"
+    },
+    {
+      "file": "audio/day08/sent-02-wo-xi-huan-shou-xie-han-zi.mp3",
+      "kind": "sent",
+      "speaker": "evan-zhao",
+      "text": "我喜欢手写汉字。"
+    },
+    {
+      "file": "audio/day08/sent-03-zhe-ge-shu-ru-fa-hen-hao-yong.mp3",
+      "kind": "sent",
+      "speaker": "evan-zhao",
+      "text": "这个输入法很好用。"
+    },
+    {
+      "file": "audio/day08/sent-04-wo-mei-tian-yong-wei-xin-he-peng-you-shuo-hua.mp3",
+      "kind": "sent",
+      "speaker": "evan-zhao",
+      "text": "我每天用微信和朋友说话。"
+    },
+    {
+      "file": "audio/day08/sent-05-wo-men-xia-lou-qu-mai-dong-xi.mp3",
+      "kind": "sent",
+      "speaker": "evan-zhao",
+      "text": "我们下楼去买东西。"
+    },
+    {
+      "file": "audio/day08/gram-01-ta-zhan-qi-lai.mp3",
+      "kind": "gram",
+      "speaker": "evan-zhao",
+      "text": "他站起来。"
+    },
+    {
+      "file": "audio/day08/gram-02-ta-hui-lai-xue-xiao.mp3",
+      "kind": "gram",
+      "speaker": "evan-zhao",
+      "text": "他回来学校。"
+    },
+    {
+      "file": "audio/day08/gram-03-ta-jin-qu-xue-xi.mp3",
+      "kind": "gram",
+      "speaker": "evan-zhao",
+      "text": "他进去学习。"
+    },
+    {
+      "file": "audio/day08/gram-04-ta-chu-lai-gong-zuo.mp3",
+      "kind": "gram",
+      "speaker": "evan-zhao",
+      "text": "他出来工作。"
+    },
+    {
+      "file": "audio/day08/gram-05-ta-xia-qu-gong-zuo.mp3",
+      "kind": "gram",
+      "speaker": "evan-zhao",
+      "text": "他下去工作。"
+    },
+    {
+      "file": "audio/day08/gram-06-ta-guo-lai.mp3",
+      "kind": "gram",
+      "speaker": "evan-zhao",
+      "text": "他过来。"
+    },
+    {
+      "file": "audio/day08/gram-07-ta-hui-qu.mp3",
+      "kind": "gram",
+      "speaker": "evan-zhao",
+      "text": "他回去。"
+    },
+    {
+      "file": "audio/day08/gram-08-lao-shi-guo-lai.mp3",
+      "kind": "gram",
+      "speaker": "evan-zhao",
+      "text": "老师过来。"
+    },
+    {
+      "file": "audio/day08/gram-09-ta-xi-huan-shang-wang-zuo-tian-shang-le-liang-ci-wang.mp3",
+      "kind": "gram",
+      "speaker": "evan-zhao",
+      "text": "他喜欢上网，昨天上了两次网。"
+    },
+    {
+      "file": "audio/day08/gram-10-ta-shang-le-wang-ni-ke-yi-fa-duan-xin.mp3",
+      "kind": "gram",
+      "speaker": "evan-zhao",
+      "text": "他上了网，你可以发短信。"
+    },
+    {
+      "file": "audio/day08/scr-01-wo-mei-tian-shang-wang-xue-xi.mp3",
+      "kind": "scr",
+      "speaker": "evan-zhao",
+      "text": "我每天上网学习，也用微信和朋友说，输入法很好用。"
+    },
+    {
+      "file": "audio/day08/scr-02-wo-xi-huan-shou-xie.mp3",
+      "kind": "scr",
+      "speaker": "evan-zhao",
+      "text": "我喜欢手写，也喜欢上网，输入法很好用，我每天用微信。"
+    },
+    {
+      "file": "audio/day08/scr-03-ta-shang-le-wang.mp3",
+      "kind": "scr",
+      "speaker": "evan-zhao",
+      "text": "他上了网，用微信和朋友说，没有手写东西。"
+    },
+    {
+      "file": "audio/day08/scr-04-peng-you-hui-lai-le.mp3",
+      "kind": "scr",
+      "speaker": "evan-zhao",
+      "text": "朋友回来了，他从学校回来，我们一起上网学习。"
+    },
+    {
+      "file": "audio/day08/read-passage-wo-mei-tian-shang-wang-xue-xi.mp3",
+      "kind": "read-passage",
+      "speaker": "evan-zhao",
+      "text": "我每天上网学习。我喜欢手写，也喜欢上网。这个输入法很好用，我每天用微信。我和朋友用微信一起学习汉语。微信很方便，我们都很喜欢。"
+    },
+    {
+      "file": "audio/day08/dlg-01-ming.mp3",
+      "kind": "dlg",
+      "speaker": "evan-zhao",
+      "text": "你今天怎么学习汉语？"
+    },
+    {
+      "file": "audio/day08/dlg-02-hong.mp3",
+      "kind": "dlg",
+      "speaker": "yu-ting",
+      "text": "我上网学习。我用电脑看老师的课，很方便。"
+    },
+    {
+      "file": "audio/day08/dlg-03-ming.mp3",
+      "kind": "dlg",
+      "speaker": "evan-zhao",
+      "text": "你学习的时候，用手写还是输入法？"
+    },
+    {
+      "file": "audio/day08/dlg-04-hong.mp3",
+      "kind": "dlg",
+      "speaker": "yu-ting",
+      "text": "我用输入法，很快。可是学习新课的时候，我用手写。"
+    },
+    {
+      "file": "audio/day08/dlg-05-ming.mp3",
+      "kind": "dlg",
+      "speaker": "evan-zhao",
+      "text": "我用手写太慢了。你用的输入法叫什么？我也想用。"
+    },
+    {
+      "file": "audio/day08/dlg-06-hong.mp3",
+      "kind": "dlg",
+      "speaker": "yu-ting",
+      "text": "好，我下课以后发微信告诉你名字呀。"
+    },
+    {
+      "file": "audio/day08/dlg-07-ming.mp3",
+      "kind": "dlg",
+      "speaker": "evan-zhao",
+      "text": "太好了！下星期我们一起上网学习吧。"
+    },
+    {
+      "file": "audio/day08/dlg-08-hong.mp3",
+      "kind": "dlg",
+      "speaker": "yu-ting",
+      "text": "好！下星期见，我们一起学习呀。"
+    }
+  ]
+}

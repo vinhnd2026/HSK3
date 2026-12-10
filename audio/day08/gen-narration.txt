@@ -1,0 +1,93 @@
+# GEN-NARRATION — HSK3 Day-08 — 34 items, ONE per line, in EXACT order
+# Voice: Evan Zhao (male) — model: eleven_v4 — single-voice TTS (ElevenLabs Text-to-Speech)
+# METHOD (same as Day-01/Day-02/Day-04/Day-05/Day-06/Day-07): generate EACH line as its OWN file,
+# one line at a time — paste one line, generate, download, move to the next line.
+# Do NOT paste all lines in one generation and do NOT slice a long file afterwards:
+# the sliced version left stray sounds and clipped single syllables on Day-03.
+# (Exception, Day-05 lesson: extracting a word from an in-context v4 sentence
+# file works when there is a real silence gap at the cut points and F0 + spectrum
+# confirm the cut — see Day-05 README, 一定, Day-06 README, 心, and Day-07
+# README, 能/容. Only use it if an isolated word keeps failing after v3
+# retakes + History Gen-2 takes. Reliable cut method: decode source to wav
+# with ffmpeg, slice in numpy, 15 ms fades in numpy, encode mp3 with
+# libmp3lame — ffmpeg -ss/-to AFTER -i silently produced all-zero files.)
+# File for each line (same order as the lines below) — see manifest.json for the full map:
+#   01-10 char: char-01-shang / char-02-wang / char-03-shou / char-04-xie /
+#     char-05-shu / char-06-ru / char-07-fa / char-08-wei / char-09-xin /
+#     char-10-xia
+#   11-14 word: word-01-shangwang / word-02-shouxie / word-03-shurufa /
+#     word-04-weixin
+#     (NO word line for 下: it is a single-character word and uses the char
+#     clip char-10-xia — same rule as Day-07's 卡/能, Day-06's 得/发,
+#     Day-05's 新/站 and Day-04's 山.)
+#   15-19 sent: sent-01-wo-mei-tian-shang-wang-xue-xi /
+#     sent-02-wo-xi-huan-shou-xie-han-zi /
+#     sent-03-zhe-ge-shu-ru-fa-hen-hao-yong /
+#     sent-04-wo-mei-tian-yong-wei-xin-he-peng-you-shuo-hua /
+#     sent-05-wo-men-xia-lou-qu-mai-dong-xi
+#   20-29 gram: gram-01-ta-zhan-qi-lai / gram-02-ta-hui-lai-xue-xiao /
+#     gram-03-ta-jin-qu-xue-xi / gram-04-ta-chu-lai-gong-zuo /
+#     gram-05-ta-xia-qu-gong-zuo / gram-06-ta-guo-lai / gram-07-ta-hui-qu /
+#     gram-08-lao-shi-guo-lai /
+#     gram-09-ta-xi-huan-shang-wang-zuo-tian-shang-le-liang-ci-wang /
+#     gram-10-ta-shang-le-wang-ni-ke-yi-fa-duan-xin
+#   30-33 scr: scr-01-wo-mei-tian-shang-wang-xue-xi /
+#     scr-02-wo-xi-huan-shou-xie / scr-03-ta-shang-le-wang /
+#     scr-04-peng-you-hui-lai-le
+#   34 read-passage: read-passage-wo-mei-tian-shang-wang-xue-xi (ONE file, whole passage read straight through)
+# NOTE: no rev lines — Day-08's Bài 1 review answers (刚 介绍 卡 能 容易)
+# are Day-07's clips (audio/day07/char-01-gang, word-01-jieshao,
+# char-04-ka, char-05-neng, word-02-rongyi); the page map points at
+# the audio/day07/ files (see README). No new rev files.
+# NOTE: single characters share no toneless pinyin here (shang/wang/shou/
+# xie/shu/ru/fa/wei/xin/xia are all distinct), so no tone-number suffix is
+# needed — unlike Day-01's rev-01-tian1 / rev-03-tian2 and Day-02's
+# char-02-bian / char-04-bian4. (信 xìn shares toneless "xin" with Day-05's
+# 新 and Day-06's 心, but filenames live in different day folders — no
+# collision.)
+# NOTE: gram-09 and gram-10 (他喜欢上网，昨天上了两次网。 /
+# 他上了网，你可以发短信。) ALSO appear in the word-1 section (上网) as the
+# separable-verb (离合动词) examples — same text, ONE clip each, no second
+# recording. 上网 is a separable verb: 了/过/numbers go BETWEEN 上 and 网.
+# Order: 10 single characters, 4 words, 5 example sentences,
+#         10 grammar examples, 4 scramble targets, 1 reading passage.
+# --- 01-10: single characters (char) ---
+上
+网
+手
+写
+输
+入
+法
+微
+信
+下
+# --- 11-14: words (word) ---
+上网
+手写
+输入法
+微信
+# --- 15-19: example sentences (sent) ---
+我每天上网学习。
+我喜欢手写汉字。
+这个输入法很好用。
+我每天用微信和朋友说话。
+我们下楼去买东西。
+# --- 20-29: grammar examples (gram, 趋向补语 V + directional complement) ---
+他站起来。
+他回来学校。
+他进去学习。
+他出来工作。
+他下去工作。
+他过来。
+他回去。
+老师过来。
+他喜欢上网，昨天上了两次网。
+他上了网，你可以发短信。
+# --- 30-33: scramble targets (scr, all Bài 6 — NO gram-scr-2 box in Bài 4) ---
+我每天上网学习，也用微信和朋友说，输入法很好用。
+我喜欢手写，也喜欢上网，输入法很好用，我每天用微信。
+他上了网，用微信和朋友说，没有手写东西。
+朋友回来了，他从学校回来，我们一起上网学习。
+# --- 34: reading passage (read-passage, ONE file) ---
+我每天上网学习。我喜欢手写，也喜欢上网。这个输入法很好用，我每天用微信。我和朋友用微信一起学习汉语。微信很方便，我们都很喜欢。
